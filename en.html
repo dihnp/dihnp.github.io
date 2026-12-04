@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio – Tran Dinh Phuc (English)</title>
+<meta name="description" content="Portfolio of Tran Dinh Phuc – Logistics & Supply Chain Management student, UTH.">
+<link rel="canonical" href="https://dihnp.github.io/en.html">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dihnp.github.io/en.html">
+<meta property="og:title" content="Portfolio – Trần Đình Phúc">
+<meta property="og:description" content="Portfolio of Tran Dinh Phuc – Logistics & Supply Chain Management student, UTH.">
+<meta property="og:image" content="https://dihnp.github.io/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Be+Vietnam+Pro:wght@400;500;600;700&family=Dancing+Script:wght@600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+  --bg:#07070A; --ink:#F5F5F4; --ink2:#D4D4D8; --mute:#A1A1AA; --dim:#6B6B75;
+  --line:rgba(255,255,255,.09); --line2:rgba(255,255,255,.16);
+  --glass:rgba(12,12,16,.56); --glass2:rgba(18,18,23,.72);
+  --red:#E5252A; --red2:#FF6B6B; --cyan:rgb(80,220,255); --cyan2:rgb(160,236,255);
+  --accent:var(--red); --accent2:var(--red2);
+  --light:255,255,255;           /* set live by the 3D scene */
+  --d:'Anton',Impact,sans-serif; --b:'Be Vietnam Pro',system-ui,sans-serif; --m:'JetBrains Mono',ui-monospace,monospace;
+  --pad:clamp(16px,4vw,48px); --max:1280px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--b);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+img{max-width:100%}
+::selection{background:var(--accent);color:#fff}
+section[data-light="cyan"]{--accent:var(--cyan);--accent2:var(--cyan2)}
+
+/* ---------- stage layers ---------- */
+.aura{position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(60vmax 50vmax at 78% 18%, rgba(var(--light),.13), transparent 60%),
+    radial-gradient(50vmax 45vmax at 12% 85%, rgba(var(--light),.08), transparent 60%),
+    var(--bg)}
+.grain{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.5;
+  background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);
+  background-size:72px 72px;mask-image:radial-gradient(ellipse at center,#000 30%,transparent 80%)}
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;display:block}
+main,nav,.rail,.hud{position:relative;z-index:2}
+
+/* ---------- type ---------- */
+.d{font-family:var(--d);text-transform:uppercase;font-weight:400;letter-spacing:.01em}
+.lab{font-family:var(--m);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent2);display:inline-flex;align-items:center;gap:10px}
+.lab::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 14px var(--accent)}
+h2.d{margin:0;font-size:clamp(46px,6.4vw,96px);line-height:1.22}
+h2.d em{font-style:normal;color:var(--accent)}
+.lead{margin:0;font-size:16px;line-height:1.75;color:var(--mute);max-width:420px}
+.chip{display:inline-block;padding:6px 12px;border:1px solid var(--line2);border-radius:999px;font-size:13px;color:var(--ink2);background:rgba(255,255,255,.02)}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.sec{padding:clamp(88px,12vw,150px) 0;position:relative;overflow-x:clip}
+html,body{overflow-x:clip}
+.sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:56px}
+.sec-head > div{display:flex;flex-direction:column;gap:16px}
+
+/* ---------- glass ---------- */
+.glass{background:var(--glass);border:1px solid var(--line);border-radius:20px;
+  -webkit-backdrop-filter:blur(18px) saturate(140%);backdrop-filter:blur(18px) saturate(140%)}
+
+/* ---------- nav ---------- */
+nav{position:fixed;top:14px;left:0;right:0;z-index:20;padding:0 var(--pad)}
+.nav-in{max-width:var(--max);margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;
+  padding:10px 10px 10px 22px;border-radius:999px;background:rgba(10,10,13,.6);border:1px solid var(--line);
+  -webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
+.logo{font-family:var(--d);font-size:24px;text-decoration:none;letter-spacing:.02em}
+.logo span{color:rgb(var(--light));transition:color .4s}
+.nav-links{display:flex;gap:26px;font-size:14px}
+.nav-links a{text-decoration:none;color:var(--ink2);transition:color .2s}
+.nav-links a:hover{color:#fff}
+.nav-r{display:flex;align-items:center;gap:8px}
+.pill{text-decoration:none;font-weight:600;font-size:14px;padding:9px 16px;border-radius:999px;border:1px solid var(--line2);transition:border-color .2s,background .2s}
+.pill:hover{border-color:#fff;background:rgba(255,255,255,.06)}
+.lang{display:flex;border:1px solid var(--line2);border-radius:999px;padding:3px;font-size:12px;font-weight:700}
+.lang span,.lang a{padding:6px 10px;border-radius:999px;text-decoration:none}
+.lang span{background:var(--ink);color:var(--bg)}
+.lang a{color:var(--ink2)}
+@media (max-width:900px){.nav-links{display:none}}
+@media (max-width:480px){.pill.li{display:none}}
+
+/* ---------- section rail + light HUD ---------- */
+.rail{position:fixed;right:22px;top:50%;transform:translateY(-50%);z-index:15;display:flex;flex-direction:column;gap:14px}
+.rail a{display:flex;align-items:center;justify-content:flex-end;gap:10px;text-decoration:none;font-family:var(--m);font-size:11px;color:var(--dim)}
+.rail a i{display:block;width:8px;height:8px;border-radius:50%;border:1px solid var(--dim);transition:all .3s}
+.rail a b{font-weight:500;opacity:0;transform:translateX(6px);transition:all .25s}
+.rail a:hover b,.rail a.on b{opacity:1;transform:none}
+.rail a.on{color:var(--ink)}
+.rail a.on i{background:rgb(var(--light));border-color:rgb(var(--light));box-shadow:0 0 12px rgb(var(--light));transform:scale(1.3)}
+.hud{position:fixed;left:var(--pad);bottom:22px;z-index:15;font-family:var(--m);font-size:11px;letter-spacing:.12em;color:var(--dim);display:flex;align-items:center;gap:10px;text-transform:uppercase}
+.hud i{width:22px;height:2px;background:rgb(var(--light));box-shadow:0 0 10px rgb(var(--light))}
+.hud b{color:var(--ink2);font-weight:500}
+@media (max-width:900px){.rail,.hud{display:none}}
+
+/* ---------- hero ---------- */
+.hero{min-height:100vh;min-height:100svh;padding-top:120px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
+/* above the 3D canvas (z 1) so the chain passes behind the red word; main (z 2, later in DOM) stays on top */
+.giant{position:absolute;z-index:2;left:0;right:0;top:96px;text-align:center;font-family:var(--d);font-size:clamp(64px,20.5vw,330px);line-height:.9;
+  color:var(--red);text-shadow:0 0 80px rgba(229,37,42,.35);white-space:nowrap;pointer-events:none;user-select:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.1fr 1fr .62fr;align-items:end;gap:24px}
+.hero-txt{display:flex;flex-direction:column;gap:18px;padding-bottom:80px}
+/* dark veil behind free-standing text so the chain passing behind never hurts legibility */
+.hero-txt,.sec-head > div:first-child,.ach-l,.ct-l{position:relative;isolation:isolate}
+.ach-l{position:sticky}
+.hero-txt::before,.sec-head > div:first-child::before,.ach-l::before,.ct-l::before{content:"";position:absolute;inset:-60px -90px -30px -120px;z-index:-1;pointer-events:none;
+  background:radial-gradient(closest-side,rgba(7,7,10,.84),rgba(7,7,10,.55) 55%,transparent)}
+h2.d{text-shadow:0 4px 30px rgba(0,0,0,.65)}
+.hero-txt::before{top:42%}  /* keep the red PORTFOLIO vivid; only the paragraph + buttons need the veil */
+.hello{font-family:'Dancing Script',cursive;font-size:38px}
+.hero h1{margin:0;font-size:clamp(54px,6.6vw,100px);line-height:1.22;text-shadow:0 4px 30px rgba(0,0,0,.6)}
+.hero h1 span{color:var(--red)}
+.hero p{margin:0;font-size:17px;line-height:1.7;color:#C4C4CC;max-width:430px;text-shadow:0 2px 16px rgba(0,0,0,.8)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;padding-top:6px}
+.btn{text-decoration:none;font-weight:700;font-size:15px;padding:15px 26px;border-radius:999px;transition:transform .2s,box-shadow .2s,background .2s}
+.btn.pri{background:var(--red);color:#fff;box-shadow:0 10px 40px -10px var(--red)}
+.btn.pri:hover{transform:translateY(-2px);box-shadow:0 16px 50px -10px var(--red)}
+.btn.sec{border:1px solid var(--line2);background:rgba(10,10,13,.5);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.btn.sec:hover{border-color:#fff}
+.portrait{display:flex;justify-content:center;align-self:end}
+.portrait img{display:block;width:100%;max-width:470px;height:auto;
+  -webkit-mask-image:linear-gradient(to bottom,#000 80%,transparent 100%);mask-image:linear-gradient(to bottom,#000 80%,transparent 100%)}
+.stats{display:flex;flex-direction:column;gap:14px;padding-bottom:80px}
+.stat{padding:16px 18px;border-radius:16px;display:flex;flex-direction:column;gap:2px}
+.stat .d{font-size:46px;line-height:1.05}
+.stat .d span{color:var(--red)}
+.stat small{font-size:13px;color:var(--mute)}
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-column:1/-1;flex-direction:row;flex-wrap:wrap;padding-bottom:40px}
+  .stat{flex:1 1 150px}
+  .hero-txt{padding-bottom:40px}
+}
+@media (max-width:720px){
+  .hero{padding-top:110px}
+  .hero-grid{grid-template-columns:1fr}
+  .portrait{order:-1}
+  .portrait img{max-width:300px}
+  .hero-txt{padding-bottom:12px}
+  .giant{top:84px}
+}
+
+/* ---------- marquee ---------- */
+.mq-wrap{overflow:hidden;border-block:1px solid var(--line);padding:22px 0;background:rgba(10,10,13,.55);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.mq{display:flex;gap:64px;width:max-content;animation:mq 30s linear infinite;font-size:30px;color:#77777F}
+.mq b{font-weight:400;color:var(--red)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* ---------- projects ---------- */
+.group{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;border-top:1px solid var(--line);padding-top:18px;margin:0 0 24px}
+.group .d{font-size:30px}
+.group small{font-size:15px;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:22px;margin-bottom:64px}
+.card{padding:30px;display:flex;flex-direction:column;gap:18px;transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .3s,background .3s}
+.card:hover{transform:translateY(-6px);border-color:color-mix(in srgb,var(--accent) 70%,transparent);background:var(--glass2)}
+.card-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.card-top > span{display:flex;align-items:baseline;gap:12px}
+.num{font-family:var(--d);font-size:34px;color:var(--accent)}
+.meta{font-size:13px;color:var(--mute)}
+.score{font-size:13px;font-weight:700;border:1px solid var(--line2);padding:5px 11px;border-radius:999px;white-space:nowrap}
+.card h3{margin:0;font-size:22px;line-height:1.35;font-weight:700}
+.card p{margin:0;font-size:15px;line-height:1.7;color:var(--mute)}
+.metric{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px 18px;padding:16px 0;border-block:1px solid var(--line)}
+.metric .d{font-size:clamp(46px,5vw,58px);line-height:1.05}
+.metric span:last-child{flex:1 1 190px;font-size:14.5px;line-height:1.55;color:var(--ink2)}
+.role{margin:0;font-size:14px;line-height:1.6;color:var(--ink2)!important}
+.role b{color:var(--accent2)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.more{align-self:flex-start;margin-top:auto;text-decoration:none;font-weight:700;font-size:15px;padding-bottom:4px;border-bottom:2px solid var(--accent);transition:gap .2s,color .2s}
+.more:hover{color:var(--accent2)}
+
+/* ---------- achievements ---------- */
+.ach{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.4fr);gap:56px;align-items:start}
+.ach-l{display:flex;flex-direction:column;gap:26px;position:sticky;top:110px}
+.big{display:flex;align-items:center;gap:20px}
+.big .d{font-size:clamp(96px,11vw,150px);line-height:.95;color:#fff;text-shadow:0 0 60px rgba(255,255,255,.18)}
+.big span:last-child{font-size:16px;line-height:1.6;color:var(--ink2)}
+.list{padding:8px 28px}
+.row{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:8px 24px;padding:22px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.row > div{display:flex;flex-direction:column;gap:4px}
+.row b{font-size:17px}
+.row small{font-size:14px;color:var(--mute)}
+.row .sc{font-weight:700;font-size:15px;min-width:40px}
+.row .dt{font-family:var(--d);font-size:28px;color:var(--accent2);min-width:110px;text-align:right}
+.bar{height:3px;border-radius:3px;background:var(--line);grid-column:1/-1;overflow:hidden}
+.bar i{display:block;height:100%;background:#fff;transform-origin:left;transform:scaleX(0);transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.in .bar i{transform:scaleX(var(--v))}
+@media (max-width:900px){.ach{grid-template-columns:1fr}.ach-l{position:static}}
+@media (max-width:520px){.row{grid-template-columns:1fr auto}.row .dt{grid-column:1/-1;text-align:left;font-size:22px}.list{padding:4px 20px}}
+
+/* ---------- skills ---------- */
+.sk-card{padding:30px;display:flex;flex-direction:column;gap:14px}
+.sk-card header{display:flex;justify-content:space-between;align-items:baseline}
+.sk-card h3{margin:0;font-size:34px}
+.sk-card ul{list-style:none;margin:0;padding:0}
+.sk-card li{font-size:15px;line-height:1.5;padding:12px 0;border-bottom:1px solid var(--line);display:flex;gap:12px}
+.sk-card li::before{content:"";flex:none;width:6px;height:6px;margin-top:8px;border-radius:50%;background:var(--accent)}
+.sk-card footer{font-size:13px;color:var(--mute);margin-top:auto;padding-top:6px}
+.sub{padding:26px 30px;display:flex;flex-direction:column;gap:14px}
+.sub h3{margin:0}
+.kv{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
+.kv:last-child{border-bottom:0}
+.kv span{font-size:14px;color:var(--mute);text-align:right}
+.kv span.hi{color:var(--accent2);font-weight:700}
+.note{font-size:14px;line-height:1.6;color:#B4B4BC;margin:0}
+.edu{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 28px}
+.edu > div{display:flex;flex-direction:column;gap:6px}
+.edu b{font-size:17px}
+.edu small{font-size:14px;color:var(--mute)}
+.gpa{font-size:15px;color:var(--ink2)}
+.gpa .d{font-size:34px;color:var(--ink)}
+
+/* ---------- contact ---------- */
+.ct{display:grid;grid-template-columns:1.1fr 1fr .85fr;gap:40px;align-items:stretch}
+.ct-l{display:flex;flex-direction:column;gap:22px}
+.links{padding:8px 26px;display:flex;flex-direction:column}
+.lnk{display:flex;align-items:center;gap:18px;padding:18px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.lnk:last-child{border-bottom:0}
+.lnk svg{flex:none;stroke:var(--accent)}
+.lnk > span{display:flex;flex-direction:column;gap:2px;flex:1;min-width:0}
+.lnk small{font-family:var(--m);font-size:11px;color:var(--mute);letter-spacing:.12em;text-transform:uppercase}
+.lnk b{font-size:16px;font-weight:600;overflow-wrap:anywhere}
+a.lnk:hover b{color:var(--accent2)}
+.cta{border-radius:22px;padding:32px;display:flex;flex-direction:column;justify-content:space-between;gap:32px;
+  background:linear-gradient(150deg,var(--accent2),var(--accent) 45%,color-mix(in srgb,var(--accent) 72%,#000));color:#05070A;box-shadow:0 30px 80px -30px var(--accent)}
+.cta .d{font-size:clamp(42px,4.4vw,56px);line-height:1.22}
+.cta a{align-self:flex-start;background:#07070A;color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:15px 24px;border-radius:999px;transition:transform .2s}
+.cta a:hover{transform:translateY(-2px)}
+footer.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:1px solid var(--line);margin-top:80px;padding:24px 0 40px;font-size:13px;color:#8A8A94}
+footer.foot span:last-child{font-family:var(--m);font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+@media (max-width:1024px){.ct{grid-template-columns:1fr 1fr}.ct-l{grid-column:1/-1}}
+@media (max-width:640px){.ct{grid-template-columns:1fr}}
+
+/* ---------- reveal ---------- */
+.js [data-r]{opacity:0;transform:translateY(36px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--dl,0s)}
+.js [data-r].in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js [data-r]{opacity:1;transform:none;transition:none}
+  .mq{animation:none}
+  .card:hover{transform:none}
+}
+</style>
+</head>
+<body>
+<div class="aura" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="giant" aria-hidden="true">PORTFOLIO</div>
+<canvas id="gl" aria-hidden="true"></canvas>
+
+<nav>
+  <div class="nav-in">
+    <a href="#top" class="logo">PHÚC<span>.</span></a>
+    <div class="nav-links">
+      <a href="#du-an">Projects</a>
+      <a href="#thanh-tich">Results</a>
+      <a href="#ky-nang">Expertise</a>
+      <a href="#lien-he">Contact</a>
+    </div>
+    <div class="nav-r">
+      <a class="pill" href="cv.pdf">CV ↗</a>
+      <a class="pill li" href="https://www.linkedin.com/in/ph%C3%BAc-tr%E1%BA%A7n-186069340">LinkedIn ↗</a>
+      <span class="lang"><a href="index.html" aria-label="Chuyển sang tiếng Việt">VI</a><span>EN</span></span>
+    </div>
+  </div>
+</nav>
+
+<div class="rail" aria-label="Section navigation">
+  <a href="#top"><b>Intro</b><i></i></a>
+  <a href="#du-an"><b>01 Projects</b><i></i></a>
+  <a href="#thanh-tich"><b>02 Results</b><i></i></a>
+  <a href="#ky-nang"><b>03 Expertise</b><i></i></a>
+  <a href="#lien-he"><b>04 Contact</b><i></i></a>
+</div>
+<div class="hud" aria-hidden="true"><i></i>Light <b id="hudName">White</b></div>
+
+<main>
+
+<!-- ============ HERO · white light ============ -->
+<section id="top" class="hero sec" data-light="white" data-name="White" style="padding-bottom:0">
+  <div class="wrap hero-grid">
+    <div class="hero-txt" data-r>
+      <span class="hello">Hello, I’m</span>
+      <h1 class="d">Tran Dinh<br>Phuc<span>.</span></h1>
+      <span class="lab">Logistics &amp; Supply Chain Management</span>
+      <p>Final-year student at UTH. I turn data into decisions — from cutting procurement costs and planning operations to optimizing inventory.</p>
+      <div class="btns">
+        <a class="btn pri" href="#du-an">View projects →</a>
+        <a class="btn sec" href="mailto:dinhphuc220403@gmail.com">Contact me</a>
+      </div>
+    </div>
+    <div class="portrait" data-r style="--dl:.15s">
+      <img src="img/portrait.webp" alt="Portrait of Tran Dinh Phuc" width="760" height="913">
+    </div>
+    <div class="stats" data-r style="--dl:.3s">
+      <div class="stat glass"><span class="d">3.72</span><small>GPA / 4.0</small></div>
+      <div class="stat glass"><span class="d">06<span>.</span></span><small>Course projects</small></div>
+      <div class="stat glass"><span class="d">8.65</span><small>Avg. project grade / 10</small></div>
+    </div>
+  </div>
+</section>
+
+<div class="mq-wrap" aria-hidden="true">
+  <div class="mq d">
+    <span>Coteccons</span><b>✦</b><span>EduDesk</span><b>✦</b><span>Vinamilk</span><b>✦</b><span>Laneige</span><b>✦</b><span>Transimex</span><b>✦</b><span>Green Supply Chain</span><b>✦</b>
+    <span>Coteccons</span><b>✦</b><span>EduDesk</span><b>✦</b><span>Vinamilk</span><b>✦</b><span>Laneige</span><b>✦</b><span>Transimex</span><b>✦</b><span>Green Supply Chain</span><b>✦</b>
+  </div>
+</div>
+
+<!-- ============ PROJECTS · red light ============ -->
+<section id="du-an" class="sec" data-light="red" data-name="Red">
+  <div class="wrap">
+    <div class="sec-head" data-r>
+      <div>
+        <span class="lab">01 — Featured projects</span>
+        <h2 class="d">The work.<br><em>Numbers that speak.</em></h2>
+      </div>
+      <p class="lead">Six team projects, each built on a real company as the case. “My role” sums up what I handled.</p>
+    </div>
+
+    <div class="group" data-r><span class="d">Core projects</span><small>Procurement · Operations · Inventory</small></div>
+    <div class="grid">
+      <article class="card glass" data-r>
+        <div class="card-top"><span><span class="num">01</span><span class="meta">Purchasing Management · Sep 2026</span></span><span class="score">9.0/10</span></div>
+        <h3>Procurement Cost Reduction Strategy – Coteccons Project</h3>
+        <p>Analyzed the material procurement cost structure of an industrial construction project, identified cost drivers and proposed a sourcing strategy for each material category.</p>
+        <div class="metric"><span class="d">−11%</span><span>target cut in material costs — about VND 3.3 billion on a VND 30 billion budget</span></div>
+        <p class="role"><b>My role:</b> Worked across the whole project; directly owned Chapter 2 – as-is procurement analysis (process, spend, ABC)</p>
+        <div class="chips"><span class="chip">Spend analysis</span><span class="chip">ABC analysis</span><span class="chip">SWOT</span><span class="chip">Kraljic matrix</span><span class="chip">TCO</span></div>
+        <a class="more" href="coteccons-en.html">View case study →</a>
+      </article>
+
+      <article class="card glass" data-r style="--dl:.08s">
+        <div class="card-top"><span><span class="num">02</span><span class="meta">Production &amp; Operations Management · Aug 2026</span></span><span class="score">8.9/10</span></div>
+        <h3>2027 Operations &amp; Production Plan – EduDesk Vietnam</h3>
+        <p>Built an annual operations plan for an educational furniture maker: assessed current capacity, planned output and set efficiency targets for the next year.</p>
+        <div class="metric"><span class="d">62→75%</span><span>OEE target for 2027; defect rate cut from 4.2% to 1.8%</span></div>
+        <p class="role"><b>My role:</b> Team leader; worked across the whole project, directly owned Chapter 1 – production diagnosis, and compiled and edited the full plan</p>
+        <div class="chips"><span class="chip">Capacity planning</span><span class="chip">OEE</span><span class="chip">Level production</span><span class="chip">Lean Six Sigma</span><span class="chip">ISO 9001</span></div>
+        <a class="more" href="edudesk-en.html">View case study →</a>
+      </article>
+
+      <article class="card glass" data-r style="--dl:.16s">
+        <div class="card-top"><span><span class="num">03</span><span class="meta">Warehouse &amp; Inventory Management · Apr 2026</span></span><span class="score">8.0/10</span></div>
+        <h3>Inventory Policy Optimization at Vinamilk</h3>
+        <p>Assessed an FMCG company’s inventory, classified its stock and proposed a control model for each group — from imported milk powder to short-shelf-life fresh milk.</p>
+        <div class="metric"><span class="d">VND 4.18B</span><span>working capital freed in condensed milk by moving from a P-system to a Q-system</span></div>
+        <p class="role"><b>My role:</b> Worked across the whole project; directly owned Chapter 6 – optimal inventory models (EOQ, Q-system, Newsvendor)</p>
+        <div class="chips"><span class="chip">ABC–VED</span><span class="chip">EOQ</span><span class="chip">ROP &amp; Safety stock</span><span class="chip">Q-system</span><span class="chip">Newsvendor</span></div>
+        <a class="more" href="vinamilk-en.html">View case study →</a>
+      </article>
+    </div>
+
+    <div class="group" data-r><span class="d">Supporting projects</span><small>Import–export · Finance · Research</small></div>
+    <div class="grid" style="margin-bottom:0">
+      <article class="card glass" data-r>
+        <div class="card-top"><span><span class="num">04</span><span class="meta">Import–Export Management · Jun 2026</span></span><span class="score">8.5/10</span></div>
+        <h3>Importing Laneige Cosmetics from South Korea</h3>
+        <p>Simulated the end-to-end import process: regulatory requirements, contract drafting and execution, customs clearance, delivery to warehouse, cost estimation and risk management.</p>
+        <div class="metric"><span class="d">≈10%</span><span>of total import cost saved by using a preferential C/O (≈ USD 3,190)</span></div>
+        <p class="role"><b>My role:</b> Worked across the whole project; directly owned Chapter 6 – import cost estimation</p>
+        <div class="chips"><span class="chip">Sales contracts</span><span class="chip">Customs clearance</span><span class="chip">Preferential C/O</span><span class="chip">Cost estimation</span><span class="chip">Risk management</span></div>
+        <a class="more" href="laneige-en.html">View case study →</a>
+      </article>
+
+      <article class="card glass" data-r style="--dl:.08s">
+        <div class="card-top"><span><span class="num">05</span><span class="meta">Corporate Financial Management · Jan 2026</span></span><span class="score">8.5/10</span></div>
+        <h3>Financial Ratio Analysis of Transimex JSC</h3>
+        <p>Assessed the financial health of a listed logistics company through its financial statements and key ratio groups, and proposed financial directions.</p>
+        <div class="metric"><span class="d">−13.24%</span><span>net profit after tax in 2024 vs. 2023 (down to VND 170.17 billion)</span></div>
+        <p class="role"><b>My role:</b> Worked across the whole project; directly owned Chapter 2 – company overview, balance sheet and income statement analysis</p>
+        <div class="chips"><span class="chip">Financial statements</span><span class="chip">Liquidity</span><span class="chip">Profitability</span><span class="chip">Capital structure</span></div>
+        <a class="more" href="transimex-en.html">View case study →</a>
+      </article>
+
+      <article class="card glass" data-r style="--dl:.16s">
+        <div class="card-top"><span><span class="num">06</span><span class="meta">Supply Chain Management · Nov 2025</span></span><span class="score">9.0/10</span></div>
+        <h3>Policy Barriers to Green Supply Chain Adoption (Research Poster)</h3>
+        <p>Investigated whether government policies and procedures hinder Vietnamese firms in greening their supply chains; surveyed companies and presented the findings as an academic poster.</p>
+        <div class="metric"><span class="d">2 firms</span><span>surveyed (packaging and transport–logistics); financial barriers stood out most</span></div>
+        <p class="role"><b>My role:</b> Took part in the full research cycle, from survey design to poster presentation</p>
+        <div class="chips"><span class="chip">Mixed methods</span><span class="chip">Company survey</span><span class="chip">Descriptive statistics</span><span class="chip">GSCM</span></div>
+        <a class="more" href="gscm-en.html">View case study →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ACHIEVEMENTS · red light ============ -->
+<section id="thanh-tich" class="sec" data-light="red" data-name="Red">
+  <div class="wrap ach">
+    <div class="ach-l" data-r>
+      <span class="lab">02 — Results</span>
+      <h2 class="d">The results.<br><em>Over time.</em></h2>
+      <div class="big"><span class="d">9.0</span><span>top grade,<br>earned on 2 projects</span></div>
+      <p class="lead">All six course projects scored 8.0 or higher, averaging 8.65/10.</p>
+    </div>
+    <div class="list glass" data-r style="--dl:.1s">
+      <div class="row"><div><b>Procurement cost reduction – Coteccons</b><small>Purchasing Management</small></div><span class="sc">9.0</span><span class="dt">09/2026</span><div class="bar"><i style="--v:.9"></i></div></div>
+      <div class="row"><div><b>2027 operations plan – EduDesk</b><small>Production &amp; Operations Management</small></div><span class="sc">8.9</span><span class="dt">08/2026</span><div class="bar"><i style="--v:.89"></i></div></div>
+      <div class="row"><div><b>Importing Laneige cosmetics</b><small>Import–Export Management</small></div><span class="sc">8.5</span><span class="dt">06/2026</span><div class="bar"><i style="--v:.85"></i></div></div>
+      <div class="row"><div><b>Inventory policy optimization – Vinamilk</b><small>Warehouse &amp; Inventory Management</small></div><span class="sc">8.0</span><span class="dt">04/2026</span><div class="bar"><i style="--v:.8"></i></div></div>
+      <div class="row"><div><b>Financial ratio analysis – Transimex</b><small>Corporate Financial Management</small></div><span class="sc">8.5</span><span class="dt">01/2026</span><div class="bar"><i style="--v:.85"></i></div></div>
+      <div class="row"><div><b>Poster: Policy barriers to green supply chains</b><small>Supply Chain Management</small></div><span class="sc">9.0</span><span class="dt">11/2025</span><div class="bar"><i style="--v:.9"></i></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS · cyan light ============ -->
+<section id="ky-nang" class="sec" data-light="cyan" data-name="Cyan">
+  <div class="wrap">
+    <div class="sec-head" data-r>
+      <div>
+        <span class="lab">03 — Expertise</span>
+        <h2 class="d">Procurement. Operations.<br><em>Inventory.</em></h2>
+      </div>
+      <p class="lead">The three areas I focus on — each one applied to a real company project.</p>
+    </div>
+    <div class="grid" style="margin-bottom:22px">
+      <div class="sk-card glass" data-r>
+        <header><h3 class="d">Procurement</h3><span class="num">01</span></header>
+        <ul>
+          <li>Spend analysis and cost structure</li>
+          <li>ABC classification, Kraljic matrix</li>
+          <li>Category-based sourcing strategy</li>
+          <li>Supplier evaluation, selection and total cost of ownership (TCO)</li>
+        </ul>
+        <footer>Applied in: Coteccons project</footer>
+      </div>
+      <div class="sk-card glass" data-r style="--dl:.08s">
+        <header><h3 class="d">Operations</h3><span class="num">02</span></header>
+        <ul>
+          <li>Capacity planning: design, effective, actual</li>
+          <li>Measuring and improving OEE</li>
+          <li>Output planning, level production strategy</li>
+          <li>Quality management: Lean Six Sigma, TQM, ISO 9001</li>
+        </ul>
+        <footer>Applied in: EduDesk Vietnam</footer>
+      </div>
+      <div class="sk-card glass" data-r style="--dl:.16s">
+        <header><h3 class="d">Inventory</h3><span class="num">03</span></header>
+        <ul>
+          <li>ABC–VED inventory classification</li>
+          <li>EOQ, reorder point (ROP), safety stock</li>
+          <li>Q-system / P-system control</li>
+          <li>Newsvendor model for short-shelf-life goods, DIO</li>
+        </ul>
+        <footer>Applied in: Vinamilk</footer>
+      </div>
+    </div>
+    <div class="grid" style="margin-bottom:0">
+      <div class="sub glass" data-r>
+        <h3 class="lab">Tools</h3>
+        <div class="kv"><b>Excel</b><span class="hi">Intermediate</span></div>
+        <p class="note">Pivot tables, VLOOKUP/XLOOKUP, nested IF, charts, spreadsheet models (EOQ, TCO, scorecards)</p>
+        <div class="kv"><b>Google Sheets</b><span>Spreadsheets, team task tracking</span></div>
+        <div class="kv"><b>Word · PowerPoint</b><span>Reports, presentations</span></div>
+      </div>
+      <div class="sub glass" data-r style="--dl:.08s">
+        <h3 class="lab">Soft skills</h3>
+        <div class="chips"><span class="chip">Communication</span><span class="chip">Teamwork</span><span class="chip">Problem-solving</span><span class="chip">Time management</span><span class="chip">Foreign languages</span></div>
+      </div>
+      <div class="sub glass" data-r style="--dl:.16s">
+        <h3 class="lab">Education</h3>
+        <div class="edu">
+          <div><b>Logistics &amp; Supply Chain Management</b><small>University of Transport Ho Chi Minh City (UTH)</small></div>
+          <span class="gpa">GPA <span class="d">3.72</span> / 4.0</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT · cyan light ============ -->
+<section id="lien-he" class="sec" data-light="cyan" data-name="Cyan" style="padding-bottom:0">
+  <div class="wrap">
+    <div class="ct">
+      <div class="ct-l" data-r>
+        <span class="lab">04 — Contact</span>
+        <h2 class="d">Let’s work<br><em>together.</em></h2>
+        <p class="lead">I’m looking for a supply chain internship in procurement, operations or inventory planning. I’d be glad to talk.</p>
+      </div>
+      <div class="links glass" data-r style="--dl:.08s">
+        <a class="lnk" href="mailto:dinhphuc220403@gmail.com">
+          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          <span><small>Email</small><b>dinhphuc220403@gmail.com</b></span>
+        </a>
+        <a class="lnk" href="tel:+84364506313">
+          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+          <span><small>Phone</small><b>(+84) 364 506 313</b></span>
+        </a>
+        <a class="lnk" href="https://www.linkedin.com/in/ph%C3%BAc-tr%E1%BA%A7n-186069340">
+          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/></svg>
+          <span><small>LinkedIn</small><b>Phuc Tran</b></span>
+        </a>
+        <a class="lnk" href="cv.pdf">
+          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M8 13h8M8 17h5"/></svg>
+          <span><small>CV (PDF)</small><b>Full CV, PDF</b></span>
+        </a>
+        <div class="lnk">
+          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          <span><small>Location</small><b>Binh Thanh, Ho Chi Minh City</b></span>
+        </div>
+      </div>
+      <div class="cta" data-r style="--dl:.16s">
+        <span class="d">Ready<br>for an<br>internship.</span>
+        <a href="mailto:dinhphuc220403@gmail.com">Get in touch ↗</a>
+      </div>
+    </div>
+    <footer class="foot">
+      <span>© 2026 Tran Dinh Phuc</span>
+      <span>Logistics · Supply Chain · HCMC</span>
+    </footer>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ UI: reveal, rail, section light name ============ -->
+<script>
+(() => {
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12, rootMargin: '0px 0px -6% 0px' });
+  document.querySelectorAll('[data-r]').forEach(el => io.observe(el));
+
+  const secs = [...document.querySelectorAll('section[data-light]')];
+  const rail = [...document.querySelectorAll('.rail a')];
+  const hud = document.getElementById('hudName');
+  let cur = -1;
+  window.__activeSection = () => {
+    const mid = innerHeight * 0.5;
+    let idx = 0;
+    secs.forEach((s, i) => { if (s.getBoundingClientRect().top <= mid) idx = i; });
+    return idx;
+  };
+  const tick = () => {
+    const i = window.__activeSection();
+    if (i !== cur) {
+      cur = i;
+      const id = secs[i].id;
+      rail.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + id));
+      hud.textContent = secs[i].dataset.name;
+      window.dispatchEvent(new CustomEvent('section-light', { detail: secs[i].dataset.light }));
+    }
+  };
+  addEventListener('scroll', tick, { passive: true });
+  addEventListener('resize', tick);
+  tick();
+})();
+
+/* Hero: move the greeting so "Hello, I’m" sits level with the vertical middle of the
+   PORTFOLIO word. Measured (baselines + cap heights), so it holds at every screen size. */
+(() => {
+  const txt = document.querySelector('.hero-txt'), hello = document.querySelector('.hello'),
+        giant = document.querySelector('.giant'), stats = document.querySelector('.stats'),
+        img = document.querySelector('.portrait img');
+  // zero-size markers sitting on each line's baseline
+  const marker = (host) => { const m = document.createElement('span'); m.style.cssText = 'display:inline-block;width:0;height:0'; host.appendChild(m); return m; };
+  const wordBl = marker(giant), helloBl = marker(hello);
+  const ctx = document.createElement('canvas').getContext('2d');
+  const capH = (el) => { const cs = getComputedStyle(el); ctx.font = `${cs.fontStyle} ${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`; return ctx.measureText('X').actualBoundingBoxAscent; };
+  // document-space top, ignoring the reveal transform
+  const docTop = (el) => { let y = 0; for (; el; el = el.offsetParent) y += el.offsetTop; return y; };
+  const align = () => {
+    txt.style.top = ''; txt.style.marginBottom = '';
+    if (innerWidth <= 720) return;                          // phone: portrait sits above, nothing to line up
+    for (let i = 0; i < 3; i++) {
+      const cur = parseFloat(txt.style.top) || 0;          // measure from the un-shifted position
+      const wordMid = docTop(wordBl) - capH(giant) / 2, helloMid = docTop(helloBl) - cur - capH(hello) / 2;
+      const shift = Math.round(wordMid - helloMid);
+      txt.style.top = shift + 'px';
+      // keep the buttons clear of the stats row when it sits underneath (2-column layout)
+      const sTop = docTop(stats), tBottom = docTop(txt) + txt.offsetHeight - parseFloat(getComputedStyle(txt).paddingBottom);
+      const statsBelow = stats.getBoundingClientRect().left < txt.getBoundingClientRect().right; // 3-col: stats sit beside, not under
+      if (statsBelow && tBottom > sTop - 24) txt.style.marginBottom = (tBottom - sTop + 24) + 'px';
+      else break;
+    }
+  };
+  align();
+  addEventListener('resize', align);
+  document.fonts && document.fonts.ready.then(align);
+  img.complete ? align() : img.addEventListener('load', align);
+})();
+</script>
+
+<!-- ============ 3D chain ============ -->
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+} }
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+
+const canvas = document.getElementById('gl');
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+let renderer;
+try {
+  renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
+} catch (e) {
+  canvas.remove();
+  throw e;
+}
+renderer.setPixelRatio(Math.min(devicePixelRatio, 1.75));
+renderer.setClearColor(0x000000, 0);
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.05;
+
+const scene = new THREE.Scene();
+
+// 7. Environment map — without it chrome renders black
+const pmrem = new THREE.PMREMGenerator(renderer);
+scene.environment = pmrem.fromScene(new RoomEnvironment(renderer), 0.04).texture;
+pmrem.dispose();
+
+const CAM_Z = 12;
+const camera = new THREE.PerspectiveCamera(50, innerWidth / innerHeight, 0.1, 80);
+camera.position.set(0, 0, CAM_Z);
+scene.add(camera);
+
+// 8. Section lights — live on the camera so they follow it down the page
+const key  = new THREE.DirectionalLight(0xffffff, 2.6); key.position.set(4, 6, 4);
+const rim  = new THREE.PointLight(0xffffff, 140, 0, 2); rim.position.set(-7, 3, -9);
+const fill = new THREE.PointLight(0xffffff, 90, 0, 2);  fill.position.set(7, -4, -8);
+camera.add(key, key.target, rim, fill);
+key.target.position.set(0, 0, -CAM_Z);
+
+// 1. One link: torus r 0.5 / tube 0.12, stretched y × 1.6
+const COUNT = 80;
+const geo = new THREE.TorusGeometry(0.5, 0.12, 22, 64);
+geo.scale(1, 1.6, 1);
+const PITCH = 2 * (0.5 - 0.12) * 1.6; // inner length: centre-to-centre of two taut, interlocked links
+
+// 7. Chrome: metalness 1, roughness 0.2 (+ env map above).
+//    uEnvTint lets the section light colour the reflections too.
+const envTint = { value: new THREE.Color(1, 1, 1) };
+const mat = new THREE.MeshStandardMaterial({ color: 0xffffff, metalness: 1, roughness: 0.2 });
+mat.onBeforeCompile = (sh) => {
+  sh.uniforms.uEnvTint = envTint;
+  sh.fragmentShader = 'uniform vec3 uEnvTint;\n' + sh.fragmentShader.replace(
+    '#include <lights_fragment_maps>',
+    '#include <lights_fragment_maps>\n#if defined( RE_IndirectSpecular )\n radiance *= uEnvTint;\n#endif\n#if defined( RE_IndirectDiffuse )\n iblIrradiance *= uEnvTint;\n#endif'
+  );
+};
+
+// 2. 80 links, one InstancedMesh, one draw call
+const chain = new THREE.InstancedMesh(geo, mat, COUNT);
+chain.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
+chain.frustumCulled = false;
+scene.add(chain);
+
+// 3. Closed CatmullRom path. The front run zig-zags down past every section;
+//    the return run goes behind the camera so the loop is never seen closing.
+let curve, linkScale = 1, COLUMN = 12;
+function buildCurve() {
+  const aspect = innerWidth / innerHeight;
+  camera.aspect = aspect;
+  camera.fov = aspect < 0.8 ? 62 : 50;
+  camera.updateProjectionMatrix();
+  const visH = 2 * CAM_Z * Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
+  const visW = visH * aspect;
+  const W = Math.min(visW * 0.36, 6.4);
+  const C = COLUMN;
+  const V = (x, y, z) => new THREE.Vector3(x, y, z);
+  const pts = [V(0.55 * W, 9.8, -1)];
+  const N = 18;
+  for (let i = 0; i <= N; i++) {
+    const u = i / N;
+    pts.push(V(
+      W * 0.82 * Math.sin(u * Math.PI * 2 * 1.75 + 0.9),
+      3.4 - u * (C + 6.8),
+      2.6 * Math.sin(u * Math.PI * 2 * 2.6 + 0.3)
+    ));
+  }
+  pts.push(V(0, -(C + 9.8), 1.5), V(0, -(C + 10.8), 8), V(0, -(C + 7), 15), V(0, -C / 2, 15.5), V(0, 6.5, 15), V(0.3 * W, 10.8, 7));
+  curve = new THREE.CatmullRomCurve3(pts, true, 'centripetal');
+  curve.arcLengthDivisions = 1200;
+  curve.updateArcLengths();
+  linkScale = (curve.getLength() / COUNT) / PITCH; // keeps the links locked at any screen size
+}
+
+// 4 + 5. Place every link on the path, every second one turned 90° around the tangent
+const P = new THREE.Vector3(), T = new THREE.Vector3(), X = new THREE.Vector3(), Z = new THREE.Vector3();
+const REF = new THREE.Vector3(0, 0, 1), M = new THREE.Matrix4(), S = new THREE.Vector3();
+function placeLinks(offset) {
+  S.setScalar(linkScale);
+  for (let i = 0; i < COUNT; i++) {
+    const t = (((i / COUNT + offset) % 1) + 1) % 1;
+    curve.getPointAt(t, P);
+    curve.getTangentAt(t, T).normalize();
+    X.crossVectors(T, REF);
+    if (X.lengthSq() < 1e-4) X.set(1, 0, 0); else X.normalize();
+    Z.crossVectors(X, T).normalize();
+    if (i & 1) M.makeBasis(Z, T, X.negate()); // 90° around the tangent
+    else       M.makeBasis(X, T, Z);
+    M.scale(S).setPosition(P);
+    chain.setMatrixAt(i, M);
+  }
+  chain.instanceMatrix.needsUpdate = true;
+}
+
+// 8. Light per section: white → red → cyan rgb(80,220,255)
+const LIGHTS = {
+  white: { c: new THREE.Color('#ffffff'),        css: [255, 255, 255] },
+  red:   { c: new THREE.Color('#ff2a2e'),        css: [255, 58, 62] },
+  cyan:  { c: new THREE.Color('rgb(80,220,255)'), css: [80, 220, 255] },
+};
+const lightNow = new THREE.Color(1, 1, 1);
+const cssNow = [255, 255, 255];
+let lightTarget = LIGHTS.white;
+addEventListener('section-light', (e) => { lightTarget = LIGHTS[e.detail] || LIGHTS.white; });
+{ const secs = document.querySelectorAll('section[data-light]'); const i = window.__activeSection ? window.__activeSection() : 0; lightTarget = LIGHTS[secs[i]?.dataset.light] || LIGHTS.white; }
+const root = document.documentElement.style;
+let lastCss = '';
+
+// 6. Scroll moves the offset (smoothed, so it feels pulled)
+let sp = 0, mx = 0, my = 0, tmx = 0, tmy = 0;
+const scrollP = () => scrollY / Math.max(1, document.documentElement.scrollHeight - innerHeight);
+sp = scrollP();
+addEventListener('pointermove', (e) => { tmx = e.clientX / innerWidth * 2 - 1; tmy = e.clientY / innerHeight * 2 - 1; }, { passive: true });
+
+function resize() {
+  renderer.setSize(innerWidth, innerHeight, false);
+  buildCurve();
+}
+addEventListener('resize', resize);
+resize();
+
+let last = performance.now();
+function frame(now) {
+  const dt = Math.min(0.05, (now - last) / 1000); last = now;
+  const k = (rate) => reduce ? 1 : 1 - Math.exp(-dt * rate);
+
+  sp += (scrollP() - sp) * k(5);
+  mx += (tmx - mx) * k(3); my += (tmy - my) * k(3);
+
+  camera.position.set(mx * 0.45, -sp * COLUMN - my * 0.3, CAM_Z);
+  camera.lookAt(mx * 0.12, -sp * COLUMN, 0);
+
+  placeLinks(-sp * 0.6);   // scroll down → chain is hauled up through the page
+
+  // light colour
+  lightNow.lerp(lightTarget.c, k(3.2));
+  key.color.copy(lightNow); rim.color.copy(lightNow); fill.color.copy(lightNow);
+  envTint.value.copy(lightNow).multiplyScalar(0.93).addScalar(0.07);
+  for (let j = 0; j < 3; j++) cssNow[j] += (lightTarget.css[j] - cssNow[j]) * k(3.2);
+  const css = cssNow.map(Math.round).join(',');
+  if (css !== lastCss) { root.setProperty('--light', css); lastCss = css; }
+
+  renderer.render(scene, camera);
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Case study – Vinamilk inventory policy optimization</title>
+<meta name="description" content="Portfolio of Tran Dinh Phuc – Logistics & Supply Chain Management student, UTH.">
+<link rel="canonical" href="https://dihnp.github.io/vinamilk-en.html">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dihnp.github.io/vinamilk-en.html">
+<meta property="og:title" content="Portfolio – Trần Đình Phúc">
+<meta property="og:description" content="Portfolio of Tran Dinh Phuc – Logistics & Supply Chain Management student, UTH.">
+<meta property="og:image" content="https://dihnp.github.io/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0B0B0D}
+a{color:#F5F5F4}a:hover{color:#FF6B6B}
+.d{font-family:'Anton',Impact,sans-serif;text-transform:uppercase;font-weight:400;letter-spacing:.01em}
+.lab{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#FF6B6B}
+.box{box-sizing:border-box;background:#141417;border:1px solid #26262B;border-radius:16px;padding:32px;min-width:0}
+.sec{max-width:1280px;margin:0 auto;padding:96px 32px 0;display:flex;flex-direction:column;gap:36px}
+.track{flex:1;height:26px;background:#1C1C21;border-radius:6px;overflow:hidden;display:flex}
+.p{margin:0;font-size:16px;line-height:1.75;color:#B4B4BC}
+.src{font-size:13px;color:#8A8A94;margin:0}
+.col{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:6px;height:100%}
+.kv{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid #26262B;font-size:14px}
+@media (prefers-reduced-motion: reduce){.rise,.mq{animation:none!important}.card:hover{transform:none}}
+</style>
+<link rel="stylesheet" href="motion.css">
+</head>
+<body>
+<div style="font-family: 'Be Vietnam Pro', system-ui, sans-serif; color: #F5F5F4; background: #0B0B0D; width: 100%; min-height: 100vh; padding-bottom: 96px">
+
+<nav style="position: sticky; top: 0; z-index: 10; background: rgba(11,11,13,0.85); backdrop-filter: blur(10px); border-bottom: 1px solid #1E1E22">
+  <div style="max-width: 1280px; margin: 0 auto; padding: 16px 32px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center">
+    <a href="en.html" style="text-decoration: none; color: #D4D4D8; font-size: 15px; font-weight: 600">← Back to home</a>
+    <span style="display: flex; align-items: center; gap: 20px"><a href="vinamilk.html" aria-label="Xem bản tiếng Việt" style="text-decoration: none; color: #D4D4D8; font-size: 13px; font-weight: 700; border: 1px solid #3F3F46; padding: 7px 12px; border-radius: 999px">VI</a><span class="d" style="font-size: 22px">PHÚC<span style="color: #E5252A">.</span></span></span>
+  </div>
+</nav>
+
+<header style="max-width: 1280px; margin: 0 auto; padding: 88px 32px 0; display: flex; flex-direction: column; gap: 28px">
+  <span class="lab">Case study 03 · Warehouse &amp; Inventory Management · Apr 2026 · Grade 8.0/10</span>
+  <h1 class="d" style="margin: 0; font-size: clamp(52px, 7vw, 104px); line-height: 1.05">Freeing the cash<br><span style="color: #E5252A">stuck in Vinamilk’s inventory.</span></h1>
+  <p class="p" style="font-size: 19px; max-width: 780px">In 2023 Vinamilk’s days inventory outstanding (DIO) reached 59.4 days — nearly double the 30 days of 2020. With cost of goods around VND 101B per day, each extra day of DIO freezes over VND 100B of working capital. The project reclassifies inventory and picks a control model for each product group.</p>
+  <p class="src">Based on public financial statements 2020–2024; model parameters are the team’s estimates.</p>
+  <div style="display: flex; flex-wrap: wrap; gap: 16px; padding-top: 8px">
+    <div class="box" style="flex: 1 1 220px; padding: 24px"><span class="d" style="font-size: 44px">59.4 → 39</span><p class="src" style="color: #A1A1AA; padding-top: 6px">Target DIO (days), base case</p></div>
+    <div class="box" style="flex: 1 1 220px; padding: 24px"><span class="d" style="font-size: 44px">≈ VND 2,020B</span><p class="src" style="color: #A1A1AA; padding-top: 6px">Working capital released</p></div>
+    <div class="box" style="flex: 1 1 220px; padding: 24px"><span class="d" style="font-size: 44px">3 models</span><p class="src" style="color: #A1A1AA; padding-top: 6px">EOQ · Q-system · Newsvendor</p></div>
+    <div class="box" style="flex: 1 1 220px; padding: 24px; background: #E5252A; border-color: #E5252A"><span class="d" style="font-size: 44px; color: #FFFFFF">VND 300–400B</span><p class="src" style="color: #FFFFFF; padding-top: 6px">Estimated savings per year</p></div>
+  </div>
+  <div style="display: flex; flex-wrap: wrap; gap: 8px 28px; font-size: 14px; color: #A1A1AA; border-top: 1px solid #26262B; padding-top: 20px">
+    <span><b style="color: #F5F5F4">My role:</b> Worked across the whole project; directly owned Chapter 6</span>
+    <span><b style="color: #F5F5F4">Tools:</b> DIO &amp; inventory turnover · ABC–VED · EOQ · ROP &amp; safety stock · Q/P-system · Newsvendor · Sensitivity analysis</span>
+  </div>
+</header>
+
+<section style="max-width: 1280px; margin: 0 auto; padding: 56px 32px 0">
+  <div class="box" style="display: flex; flex-direction: column; gap: 26px; border-color: #3F3F46">
+    <h2 class="d" style="margin: 0; font-size: 30px">At a glance</h2>
+    <div style="display: flex; flex-wrap: wrap; gap: 26px 36px">
+      <div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 8px"><span class="lab">Context</span><span style="font-size: 15px; line-height: 1.65; color: #E4E4E7">Days inventory outstanding rose from about 30 to 59.4 days in 2023, tying up about VND 2,900B of working capital.</span></div>
+      <div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 8px"><span class="lab">What I did</span><span style="font-size: 15px; line-height: 1.65; color: #E4E4E7">Worked across the whole project; directly owned Chapter 6 – EOQ, Q-system and Newsvendor models, with safety stock and reorder points per product group.</span></div>
+      <div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 8px"><span class="lab">Result</span><span style="font-size: 15px; line-height: 1.65; color: #E4E4E7">The Q-system cuts 119,300 cans of safety stock (≈ VND 4.18B) for condensed milk; the base case frees ≈ VND 2,020B. Grade 8.0/10.</span></div>
+      <div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 8px"><span class="lab">Skills shown</span><span style="font-size: 15px; line-height: 1.65; color: #E4E4E7">EOQ · ROP · Safety stock · Q/P-system · Newsvendor · Sensitivity analysis</span></div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 8px; padding-top: 20px; border-top: 1px solid #33333A"><span class="lab">If I did it again, I would</span><span style="font-size: 16px; line-height: 1.65; color: #F5F5F4">Turn the models into an Excel file with adjustable inputs (D, S, H, σ, service level) so readers can test scenarios themselves.</span></div>
+  </div>
+</section>
+
+<section class="sec">
+  <div style="display: flex; flex-direction: column; gap: 12px"><span class="lab">01 — Problem</span><h2 class="d" style="margin: 0; font-size: 52px; line-height: 1.1">Inventory days nearly doubled</h2></div>
+  <div style="display: flex; flex-wrap: wrap; gap: 24px">
+    <div class="box" style="flex: 999 1 560px; display: flex; flex-direction: column; gap: 14px">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px"><h3 style="margin: 0; font-size: 18px">Days inventory outstanding — DIO (days)</h3><span style="font-size: 13px; color: #A1A1AA"><span style="display: inline-block; width: 18px; border-top: 2px dashed #F5F5F4; vertical-align: middle"></span> Internal 2020 benchmark</span></div>
+      <div style="position: relative; display: flex; gap: 28px; height: 240px; border-bottom: 1px solid #33333A; padding: 22px 12px 0">
+        <div aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: 50.5%; border-top: 2px dashed #F5F5F4; opacity: .6"></div>
+        <div class="col"><span style="font-size: 14px; font-weight: 700">~30</span><div style="width: 100%; height: 50.5%; background: #6B6B75; border-radius: 4px 4px 0 0"></div></div>
+        <div class="col"><span style="font-size: 14px; font-weight: 700">~40</span><div style="width: 100%; height: 67.3%; background: #6B6B75; border-radius: 4px 4px 0 0"></div></div>
+        <div class="col"><span style="font-size: 14px; font-weight: 700">~33</span><div style="width: 100%; height: 55.6%; background: #6B6B75; border-radius: 4px 4px 0 0"></div></div>
+        <div class="col"><span style="font-size: 14px; font-weight: 700; color: #F5F5F4">59.4</span><div style="width: 100%; height: 100%; background: #A1A1AA; border-radius: 4px 4px 0 0"></div></div>
+      </div>
+      <div style="display: flex; gap: 28px; padding: 0 12px; font-size: 13px; color: #A1A1AA; text-align: center"><span style="flex: 1">2020</span><span style="flex: 1">2021</span><span style="flex: 1">2022</span><span style="flex: 1">2023</span></div>
+    </div>
+    <div class="box" style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 14px; justify-content: center">
+      <span class="d" style="font-size: 72px; line-height: 1; color: #A1A1AA">~VND 2,900B</span>
+      <p class="p" style="font-size: 15px">Working capital tied up in 2023 versus the 2020 optimum (29 extra days × ~VND 100B/day) — a large opportunity cost with deposit rates around 5–6% a year.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div style="display: flex; flex-direction: column; gap: 12px"><span class="lab">02 — Classification</span><h2 class="d" style="margin: 0; font-size: 52px; line-height: 1.1">One model per product group</h2></div>
+  <div class="box" style="display: flex; flex-direction: column; gap: 6px">
+    <h3 style="margin: 0 0 10px; font-size: 18px">ABC classification by revenue share and shelf life</h3>
+    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding: 12px 0; border-bottom: 1px solid #26262B"><b style="width: 28px; color: #FF6B6B">A</b><span style="width: 210px; font-size: 15px; font-weight: 600">Fresh &amp; liquid milk</span><div class="track" style="flex: 1 1 200px; height: 20px"><div style="width: 100%; background: #E5252A"></div></div><span style="width: 70px; font-size: 14px">40–45%</span><span style="width: 110px; font-size: 13px; color: #A1A1AA">Shelf life 7–15 days</span><span style="width: 150px; font-size: 14px; font-weight: 700">Newsvendor</span></div>
+    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding: 12px 0; border-bottom: 1px solid #26262B"><b style="width: 28px; color: #FF6B6B">A</b><span style="width: 210px; font-size: 15px; font-weight: 600">Sweetened condensed milk</span><div class="track" style="flex: 1 1 200px; height: 20px"><div style="width: 35.3%; background: #E5252A"></div></div><span style="width: 70px; font-size: 14px">~15%</span><span style="width: 110px; font-size: 13px; color: #A1A1AA">Shelf life 12–18 months</span><span style="width: 150px; font-size: 14px; font-weight: 700">EOQ + Q-system</span></div>
+    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding: 12px 0; border-bottom: 1px solid #26262B"><b style="width: 28px; color: #D4D4D8">B</b><span style="width: 210px; font-size: 15px; font-weight: 600">Milk powder (imported input)</span><div class="track" style="flex: 1 1 200px; height: 20px"><div style="width: 41.2%; background: #8A8A94"></div></div><span style="width: 70px; font-size: 14px">15–20%</span><span style="width: 110px; font-size: 13px; color: #A1A1AA">Shelf life 18–24 months</span><span style="width: 150px; font-size: 14px; font-weight: 700">EOQ</span></div>
+    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding: 12px 0; border-bottom: 1px solid #26262B"><b style="width: 28px; color: #D4D4D8">B</b><span style="width: 210px; font-size: 15px; font-weight: 600">Yogurt</span><div class="track" style="flex: 1 1 200px; height: 20px"><div style="width: 23.5%; background: #8A8A94"></div></div><span style="width: 70px; font-size: 14px">~10%</span><span style="width: 110px; font-size: 13px; color: #A1A1AA">Shelf life 30–45 days</span><span style="width: 150px; font-size: 14px; font-weight: 700">Newsvendor + P</span></div>
+    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding: 12px 0"><b style="width: 28px; color: #8A8A94">C</b><span style="width: 210px; font-size: 15px; font-weight: 600">Ice cream, cheese, juice</span><div class="track" style="flex: 1 1 200px; height: 20px"><div style="width: 17.6%; background: #4A4A53"></div></div><span style="width: 70px; font-size: 14px">5–10%</span><span style="width: 110px; font-size: 13px; color: #A1A1AA">Varies</span><span style="width: 150px; font-size: 14px; font-weight: 700">Periodic review</span></div>
+    <p class="p" style="font-size: 15px; padding-top: 10px">Class A is not uniform: fresh milk has a very short shelf life and needs a daily output decision, while condensed milk stores long with steady demand. So models are chosen by product behavior, not value alone.</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div style="display: flex; flex-direction: column; gap: 12px"><span class="lab">03 — Models</span><h2 class="d" style="margin: 0; font-size: 52px; line-height: 1.1">From formula to numbers</h2></div>
+  <div style="display: flex; flex-wrap: wrap; gap: 24px">
+    <div class="box" style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 10px">
+      <span class="lab">EOQ · Imported milk powder</span>
+      <span class="d" style="font-size: 48px">Q* = 500 tonnes</span>
+      <p class="src" style="color: #A1A1AA">Q* = √(2DS/H) = √(2 × 15,000 × 50 / 6)</p>
+      <div style="display: flex; flex-direction: column; padding-top: 6px">
+        <div class="kv"><span style="color: #B4B4BC">Orders per year</span><b>30 per year</b></div>
+        <div class="kv"><span style="color: #B4B4BC">Total inventory cost</span><b>≈ VND 3B/year</b></div>
+        <div class="kv"><span style="color: #B4B4BC">Safety stock (95%)</span><b>693 tonnes</b></div>
+        <div class="kv"><span style="color: #B4B4BC">Reorder point</span><b>2,128 tonnes</b></div>
+      </div>
+      <p class="p" style="font-size: 15px">Cutting lead time from 35 to 25 days via a framework contract removes 108 tonnes of stock, about VND 64.8B of capital.</p>
+    </div>
+    <div class="box" style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 10px">
+      <span class="lab">Q-system · Condensed milk</span>
+      <span class="d" style="font-size: 48px">−VND 4.18B</span>
+      <p class="src" style="color: #A1A1AA">Required safety stock (cans)</p>
+      <div style="display: flex; flex-direction: column; gap: 6px"><span style="font-size: 13px">Q-system (continuous review)</span><div style="display: flex; align-items: center; gap: 10px"><div class="track"><div style="width: 60.3%; background: #E5252A"></div></div><b style="width: 70px; text-align: right; font-size: 14px">181,500</b></div></div>
+      <div style="display: flex; flex-direction: column; gap: 6px"><span style="font-size: 13px">P-system (7-day review)</span><div style="display: flex; align-items: center; gap: 10px"><div class="track"><div style="width: 100%; background: #6B6B75"></div></div><b style="width: 70px; text-align: right; font-size: 14px">300,800</b></div></div>
+      <div class="kv" style="margin-top: 6px"><span style="color: #B4B4BC">Reorder point</span><b>2,374,000 cans</b></div>
+      <div class="kv"><span style="color: #B4B4BC">Optimal batch size</span><b>1,238,000 cans</b></div>
+      <p class="p" style="font-size: 15px">The Q-system cuts safety stock by 119,300 cans thanks to a real-time WMS.</p>
+    </div>
+    <div class="box" style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 10px">
+      <span class="lab">Newsvendor · Fresh milk</span>
+      <span class="d" style="font-size: 48px">CR = 0.545</span>
+      <p class="src" style="color: #A1A1AA">VND 9,600 margin per liter vs. VND 8,000 disposal cost</p>
+      <div style="display: flex; flex-direction: column; padding-top: 6px">
+        <div class="kv"><span style="color: #B4B4BC">Stable demand (σ 10,000 L)</span><b>+1.1%</b></div>
+        <div class="kv"><span style="color: #B4B4BC">Holiday periods (σ 20,000 L)</span><b>+2.2%</b></div>
+        <div class="kv"><span style="color: #B4B4BC">Expected waste reduction</span><b>25–30%</b></div>
+      </div>
+      <p class="p" style="font-size: 15px">CR &gt; 0.5, so slight overproduction protects market share; the way out of the waste-vs-stockout trade-off is better forecasting to reduce σ.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div style="display: flex; flex-direction: column; gap: 12px"><span class="lab">04 — Impact</span><h2 class="d" style="margin: 0; font-size: 52px; line-height: 1.1">Each day of DIO ≈ VND 101B</h2></div>
+  <div style="display: flex; flex-wrap: wrap; gap: 24px">
+    <div class="box" style="flex: 1 1 480px; display: flex; flex-direction: column; gap: 16px">
+      <h3 style="margin: 0; font-size: 18px">DIO by group: current → proposed (days)</h3>
+      <div style="display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 13px; color: #A1A1AA"><span><span style="display: inline-block; width: 10px; height: 10px; background: #6B6B75; border-radius: 2px"></span> Current</span><span><span style="display: inline-block; width: 10px; height: 10px; background: #E5252A; border-radius: 2px"></span> Proposed</span></div>
+      <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px"><span style="width: 150px; font-size: 14px">Milk powder input</span><div style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 5px"><div class="track" style="height: 14px"><div style="width: 100%; background: #6B6B75"></div></div><div class="track" style="height: 14px"><div style="width: 65.4%; background: #E5252A"></div></div></div><b style="width: 90px; font-size: 14px">65 → 40–45</b></div>
+      <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px"><span style="width: 150px; font-size: 14px">Condensed milk</span><div style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 5px"><div class="track" style="height: 14px"><div style="width: 69.2%; background: #6B6B75"></div></div><div class="track" style="height: 14px"><div style="width: 50%; background: #E5252A"></div></div></div><b style="width: 90px; font-size: 14px">45 → 30–35</b></div>
+      <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px"><span style="width: 150px; font-size: 14px">Fresh milk</span><div style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 5px"><div class="track" style="height: 14px"><div style="width: 23.1%; background: #6B6B75"></div></div><div class="track" style="height: 14px"><div style="width: 15.4%; background: #E5252A"></div></div></div><b style="width: 90px; font-size: 14px">15 → 10</b></div>
+      <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; border-top: 1px solid #26262B; padding-top: 14px"><span style="width: 150px; font-size: 14px; font-weight: 700; color: #FF6B6B">Whole system</span><div style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 5px"><div class="track" style="height: 14px"><div style="width: 90.8%; background: #6B6B75"></div></div><div class="track" style="height: 14px"><div style="width: 57.7%; background: #E5252A"></div></div></div><b style="width: 90px; font-size: 14px">59 → 35–40</b></div>
+    </div>
+    <div class="box" style="flex: 1 1 480px; display: flex; flex-direction: column; gap: 16px">
+      <h3 style="margin: 0; font-size: 18px">Working capital released by scenario (VND billion)</h3>
+      <div style="display: flex; flex-direction: column; gap: 6px"><span style="font-size: 14px">Conservative · DIO 45 days · ~VND 70.7B financial return/year</span><div style="display: flex; align-items: center; gap: 14px"><div class="track"><div style="width: 58.3%; background: #8A8A94"></div></div><b style="width: 60px; text-align: right">1,414</b></div></div>
+      <div style="display: flex; flex-direction: column; gap: 6px"><span style="font-size: 14px; font-weight: 700">Base · DIO 39 days · ~VND 101B/year</span><div style="display: flex; align-items: center; gap: 14px"><div class="track"><div style="width: 83.3%; background: #E5252A"></div></div><b style="width: 60px; text-align: right">2,020</b></div></div>
+      <div style="display: flex; flex-direction: column; gap: 6px"><span style="font-size: 14px">Optimistic · DIO 35 days · ~VND 121.2B/year</span><div style="display: flex; align-items: center; gap: 14px"><div class="track"><div style="width: 100%; background: #FF8A8A"></div></div><b style="width: 60px; text-align: right">2,424</b></div></div>
+      <p class="p" style="font-size: 15px">Prerequisites: a real-time WMS with ≥ 98% accuracy, upgraded fresh-milk forecasting (ARIMA or machine learning), and recalibrating S, H and σ at least quarterly.</p>
+    </div>
+  </div>
+  <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; border-top: 1px solid #26262B; padding-top: 28px">
+    <a href="en.html" style="text-decoration: none; font-weight: 600; color: #D4D4D8">← All projects</a>
+    <a href="laneige-en.html" style="background: #E5252A; color: #FFFFFF; text-decoration: none; font-weight: 700; padding: 14px 24px; border-radius: 999px">Next project: Laneige →</a>
+  </div>
+</section>
+
+</div>
+
+<script src="motion.js"></script>
+</body>
+</html>

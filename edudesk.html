@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Case study – Kế hoạch vận hành EduDesk 2027</title>
+<meta name="description" content="Portfolio của Trần Đình Phúc – sinh viên Logistics & Quản lý chuỗi cung ứng, UTH.">
+<link rel="canonical" href="https://dihnp.github.io/edudesk.html">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dihnp.github.io/edudesk.html">
+<meta property="og:title" content="Portfolio – Trần Đình Phúc">
+<meta property="og:description" content="Portfolio của Trần Đình Phúc – sinh viên Logistics & Quản lý chuỗi cung ứng, UTH.">
+<meta property="og:image" content="https://dihnp.github.io/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0B0B0D}
+a{color:#F5F5F4}a:hover{color:#FF6B6B}
+.d{font-family:'Anton',Impact,sans-serif;text-transform:uppercase;font-weight:400;letter-spacing:.01em}
+.lab{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#FF6B6B}
+.box{box-sizing:border-box;background:#141417;border:1px solid #26262B;border-radius:16px;padding:32px;min-width:0}
+.sec{max-width:1280px;margin:0 auto;padding:96px 32px 0;display:flex;flex-direction:column;gap:36px}
+.track{flex:1;height:26px;background:#1C1C21;border-radius:6px;overflow:hidden;display:flex}
+.p{margin:0;font-size:16px;line-height:1.75;color:#B4B4BC}
+.src{font-size:13px;color:#8A8A94;margin:0}
+.col{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:6px;height:100%}
+@media (prefers-reduced-motion: reduce){.rise,.mq{animation:none!important}.card:hover{transform:none}}
+/* OEE rows: nhãn | cột | số liệu luôn nằm trên một hàng */
+.box > div[style*="gap: 10px 18px"]{display:grid!important;grid-template-columns:200px minmax(0,1fr) auto}
+.box > div[style*="gap: 10px 18px"] > div{min-width:0}
+@media (max-width:640px){
+  .box > div[style*="gap: 10px 18px"]{grid-template-columns:minmax(0,1fr) auto}
+  .box > div[style*="gap: 10px 18px"] > span{width:auto!important}
+  .box > div[style*="gap: 10px 18px"] > div{grid-column:1/-1;order:3}
+}
+</style>
+<link rel="stylesheet" href="motion.css">
+</head>
+<body>
+<div style="font-family: 'Be Vietnam Pro', system-ui, sans-serif; color: #F5F5F4; background: #0B0B0D; width: 100%; min-height: 100vh; padding-bottom: 96px">
+
+<nav style="position: sticky; top: 0; z-index: 10; background: rgba(11,11,13,0.85); backdrop-filter: blur(10px); border-bottom: 1px solid #1E1E22">
+  <div style="max-width: 1280px; margin: 0 auto; padding: 16px 32px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center">
+    <a href="index.html" style="text-decoration: none; color: #D4D4D8; font-size: 15px; font-weight: 600">← Về trang chính</a>
+    <span style="display: flex; align-items: center; gap: 20px"><a href="edudesk-en.html" aria-label="View in English" style="text-decoration: none; color: #D4D4D8; font-size: 13px; font-weight: 700; border: 1px solid #3F3F46; padding: 7px 12px; border-radius: 999px">EN</a><span class="d" style="font-size: 22px">PHÚC<span style="color: #E5252A">.</span></span></span>
+  </div>
+</nav>
+
+<header style="max-width: 1280px; margin: 0 auto; padding: 88px 32px 0; display: flex; flex-direction: column; gap: 28px">
+  <span class="lab">Case study 02 · Quản trị vận hành &amp; sản xuất · 08/2026 · Điểm 8.9/10</span>
+  <h1 class="d" style="margin: 0; font-size: clamp(52px, 7vw, 104px); line-height: 1.05">Kế hoạch vận hành 2027.<br><span style="color: #E5252A">Khai thác công suất sẵn có.</span></h1>
+  <p class="p" style="font-size: 19px; max-width: 780px">EduDesk Việt Nam sản xuất bàn ghế học sinh (dòng EDS) tại KCN Đức Hòa III, Long An. Bài toán: nâng sản lượng từ 124.400 lên 150.000 bộ trong năm 2027 mà không mở rộng nhà máy — bằng cách lấy lại phần công suất đang bị lãng phí.</p>
+  <p class="src">Doanh nghiệp tình huống do nhóm xây dựng; số liệu giả định để minh họa phương pháp.</p>
+  <div style="display: flex; flex-wrap: wrap; gap: 16px; padding-top: 8px">
+    <div class="box" style="flex: 1 1 220px; padding: 24px"><span class="d" style="font-size: 44px">150.000 bộ</span><p class="src" style="color: #A1A1AA; padding-top: 6px">Sản lượng 2027 (+20,6%)</p></div>
+    <div class="box" style="flex: 1 1 220px; padding: 24px"><span class="d" style="font-size: 44px">62% → 75%</span><p class="src" style="color: #A1A1AA; padding-top: 6px">Hiệu suất thiết bị tổng thể (OEE)</p></div>
+    <div class="box" style="flex: 1 1 220px; padding: 24px"><span class="d" style="font-size: 44px">−60.000đ</span><p class="src" style="color: #A1A1AA; padding-top: 6px">Giá thành mỗi bộ (1.010.000 → 950.000)</p></div>
+    <div class="box" style="flex: 1 1 220px; padding: 24px; background: #E5252A; border-color: #E5252A"><span class="d" style="font-size: 44px; color: #FFFFFF">+15,14 tỷ</span><p class="src" style="color: #FFFFFF; padding-top: 6px">Lợi nhuận gộp tăng thêm</p></div>
+  </div>
+  <div style="display: flex; flex-wrap: wrap; gap: 8px 28px; font-size: 14px; color: #A1A1AA; border-top: 1px solid #26262B; padding-top: 20px">
+    <span><b style="color: #F5F5F4">Vai trò:</b> Trưởng nhóm; tham gia toàn bộ dự án, trực tiếp phụ trách Chương 1</span>
+    <span><b style="color: #F5F5F4">Công cụ:</b> Phân rã OEE · Fishbone · Pareto · Dự báo xu thế · Chỉ số mùa vụ · Sản xuất san bằng · ABC/EOQ/ROP · ROI</span>
+  </div>
+</header>
+
+<section style="max-width: 1280px; margin: 0 auto; padding: 56px 32px 0">
+  <div class="box" style="display: flex; flex-direction: column; gap: 26px; border-color: #3F3F46">
+    <h2 class="d" style="margin: 0; font-size: 30px">Tóm tắt nhanh</h2>
+    <div style="display: flex; flex-wrap: wrap; gap: 26px 36px">
+      <div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 8px"><span class="lab">Bối cảnh</span><span style="font-size: 15px; line-height: 1.65; color: #E4E4E7">Nhà máy bàn ghế học sinh chỉ khai thác 62,2% công suất thiết kế, cần đạt 150.000 bộ năm 2027 mà không mở rộng đầu tư.</span></div>
+      <div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 8px"><span class="lab">Việc tôi làm</span><span style="font-size: 15px; line-height: 1.65; color: #E4E4E7">Trưởng nhóm; tham gia toàn bộ dự án, trực tiếp phụ trách Chương 1 – phân tích hiện trạng sản xuất (công suất, OEE, tổn thất), tổng hợp và biên tập đề án.</span></div>
+      <div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 8px"><span class="lab">Kết quả</span><span style="font-size: 15px; line-height: 1.65; color: #E4E4E7">Kế hoạch nâng OEE 62,2% → 75%, giảm giá thành 60.000đ/bộ, lợi nhuận gộp +15,14 tỷ, hoàn vốn 9,5–19,3 tháng. Điểm 8.9/10.</span></div>
+      <div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 8px"><span class="lab">Kỹ năng thể hiện</span><span style="font-size: 15px; line-height: 1.65; color: #E4E4E7">Phân rã OEE · Pareto tổn thất · Hoạch định công suất · Sản xuất san bằng · Điều phối nhóm</span></div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 8px; padding-top: 20px; border-top: 1px solid #33333A"><span class="lab">Nếu làm lại, tôi sẽ</span><span style="font-size: 16px; line-height: 1.65; color: #F5F5F4">Lập kế hoạch sản xuất san bằng theo tuần thay vì theo tháng trên Excel, để thấy rõ hơn điểm nghẽn kho thành phẩm trong mùa cao điểm.</span></div>
+  </div>
+</section>
+
+<section class="sec">
+  <div style="display: flex; flex-direction: column; gap: 12px"><span class="lab">01 — Chẩn đoán</span><h2 class="d" style="margin: 0; font-size: 52px; line-height: 1.1">37,8% công suất đang bị bỏ phí</h2></div>
+  <div style="display: flex; flex-wrap: wrap; gap: 24px">
+    <div class="box" style="flex: 999 1 560px; display: flex; flex-direction: column; gap: 14px">
+      <h3 style="margin: 0; font-size: 18px">Ba cấp độ công suất (bộ/năm)</h3>
+      <div style="display: flex; align-items: center; gap: 14px"><span style="width: 150px; font-size: 14px">Thiết kế</span><div class="track"><div style="width: 100%; background: #4A4A53"></div></div><span style="width: 76px; text-align: right; font-weight: 700">200.000</span></div>
+      <div style="display: flex; align-items: center; gap: 14px"><span style="width: 150px; font-size: 14px">Hiệu dụng (85%)</span><div class="track"><div style="width: 85%; background: #8A8A94"></div></div><span style="width: 76px; text-align: right; font-weight: 700">170.000</span></div>
+      <div style="display: flex; align-items: center; gap: 14px"><span style="width: 150px; font-size: 14px">Thực tế 2026</span><div class="track"><div style="width: 62.2%; background: #D4D4D8"></div></div><span style="width: 76px; text-align: right; font-weight: 700">124.400</span></div>
+      <div style="display: flex; align-items: center; gap: 14px"><span style="width: 150px; font-size: 14px; color: #FF6B6B; font-weight: 700">Kế hoạch 2027</span><div class="track"><div style="width: 75%; background: #E5252A"></div></div><span style="width: 76px; text-align: right; font-weight: 700">150.000</span></div>
+      <p class="p" style="font-size: 15px; padding-top: 6px">Nhà máy chỉ khai thác 62,2% công suất thiết kế, thấp hơn chuẩn ngành sản xuất rời rạc 22,8 điểm. Vì vậy chiến lược được chọn là tối ưu năng lực hiện hữu thay vì đầu tư mở rộng.</p>
+    </div>
+    <div class="box" style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 16px">
+      <h3 style="margin: 0; font-size: 18px">Sản lượng thực hiện (nghìn bộ)</h3>
+      <div style="display: flex; gap: 12px; height: 200px; border-bottom: 1px solid #33333A">
+        <div class="col"><span style="font-size: 13px; font-weight: 700">68</span><div style="width: 100%; height: 54.7%; background: #4A4A53; border-radius: 4px 4px 0 0"></div></div>
+        <div class="col"><span style="font-size: 13px; font-weight: 700">98</span><div style="width: 100%; height: 78.8%; background: #4A4A53; border-radius: 4px 4px 0 0"></div></div>
+        <div class="col"><span style="font-size: 13px; font-weight: 700">110</span><div style="width: 100%; height: 88.4%; background: #6B6B75; border-radius: 4px 4px 0 0"></div></div>
+        <div class="col"><span style="font-size: 13px; font-weight: 700">118</span><div style="width: 100%; height: 94.9%; background: #8A8A94; border-radius: 4px 4px 0 0"></div></div>
+        <div class="col"><span style="font-size: 13px; font-weight: 700">124</span><div style="width: 100%; height: 100%; background: #D4D4D8; border-radius: 4px 4px 0 0"></div></div>
+      </div>
+      <div style="display: flex; gap: 12px; font-size: 12px; color: #A1A1AA; text-align: center"><span style="flex: 1">2021</span><span style="flex: 1">2023</span><span style="flex: 1">2024</span><span style="flex: 1">2025</span><span style="flex: 1">2026</span></div>
+      <p class="src">Năm 2024 nâng công suất thiết kế từ 120.000 lên 200.000 bộ, nhưng mức khai thác giảm còn 55–62%.</p>
+    </div>
+  </div>
+  <div style="display: flex; flex-wrap: wrap; gap: 24px">
+    <div class="box" style="flex: 999 1 560px; display: flex; flex-direction: column; gap: 16px">
+      <h3 style="margin: 0; font-size: 18px">75.600 bộ bị mất năm 2026 — đến từ đâu?</h3>
+      <div style="display: flex; height: 64px; border-radius: 8px; overflow: hidden">
+        <div style="width: 47.6%; background: #5B5B66; display: flex; flex-direction: column; justify-content: center; padding-left: 14px"><b style="font-size: 15px">Dừng máy 47,6%</b><span style="font-size: 13px">36.000 bộ · 8,64 tỷ</span></div>
+        <div style="width: 45.1%; background: #44444D; color: #F5F5F4; display: flex; flex-direction: column; justify-content: center; padding-left: 14px"><b style="font-size: 15px">Chạy chậm 45,1%</b><span style="font-size: 13px">34.100 bộ · 8,18 tỷ</span></div>
+        <div style="width: 7.3%; background: #2A2A30"></div>
+      </div>
+      <span style="font-size: 14px; color: #A1A1AA">Sản phẩm không đạt chỉ chiếm 7,3% (5.500 bộ · 1,32 tỷ)</span>
+      <p class="p" style="font-size: 15px">Tổng lợi nhuận gộp bỏ lỡ 18,14 tỷ đồng, bằng 10,1% doanh thu. Kết quả bác bỏ giả định “chất lượng là nguyên nhân chính”: cần tập trung giảm dừng máy và nâng tốc độ chuyền. Nút cổ chai nằm ở công đoạn sơn tĩnh điện (takt time 90 giây).</p>
+    </div>
+    <div class="box" style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 14px; justify-content: center">
+      <span class="d" style="font-size: 72px; line-height: 1; color: #A1A1AA">4,2%</span>
+      <p class="p" style="font-size: 15px">Tỷ lệ sản phẩm lỗi năm 2026 — cao gấp đôi thông lệ ngành nội thất kim loại (1–2%). 5.450 trên 129.850 bộ kiểm tra không đạt, lỗi sơn chiếm nhiều nhất.</p>
+      <p class="p" style="font-size: 15px">Lao động: 4,31 giờ công/bộ so với 2,58 giờ lý thuyết — 40,1% thời gian không tạo giá trị, chủ yếu do chuyền dừng.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div style="display: flex; flex-direction: column; gap: 12px"><span class="lab">02 — Mục tiêu vận hành</span><h2 class="d" style="margin: 0; font-size: 52px; line-height: 1.1">Phân rã OEE thành 3 đòn bẩy</h2></div>
+  <div class="box" style="display: flex; flex-direction: column; gap: 22px">
+    <div style="display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 13px; color: #A1A1AA"><span><span style="display: inline-block; width: 10px; height: 10px; background: #6B6B75; border-radius: 2px"></span> 2026</span><span><span style="display: inline-block; width: 10px; height: 10px; background: #E5252A; border-radius: 2px"></span> Mục tiêu 2027</span><span>│ Chuẩn ngành ghi bên phải</span></div>
+    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px"><span style="width: 200px; font-size: 15px; font-weight: 600">Khả dụng (Availability)</span><div style="flex: 1 1 360px; display: flex; flex-direction: column; gap: 6px"><div class="track" style="height: 18px"><div style="width: 82%; background: #6B6B75"></div></div><div class="track" style="height: 18px"><div style="width: 88%; background: #E5252A"></div></div></div><span style="width: 150px; font-size: 15px"><b>82,0 → 88,0%</b> <span style="color: #A1A1AA">· 90</span></span></div>
+    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px"><span style="width: 200px; font-size: 15px; font-weight: 600">Hiệu suất (Performance)</span><div style="flex: 1 1 360px; display: flex; flex-direction: column; gap: 6px"><div class="track" style="height: 18px"><div style="width: 79.2%; background: #6B6B75"></div></div><div class="track" style="height: 18px"><div style="width: 86.8%; background: #E5252A"></div></div></div><span style="width: 150px; font-size: 15px"><b>79,2 → 86,8%</b> <span style="color: #A1A1AA">· 95</span></span></div>
+    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px"><span style="width: 200px; font-size: 15px; font-weight: 600">Chất lượng (Quality)</span><div style="flex: 1 1 360px; display: flex; flex-direction: column; gap: 6px"><div class="track" style="height: 18px"><div style="width: 95.8%; background: #6B6B75"></div></div><div class="track" style="height: 18px"><div style="width: 98.2%; background: #E5252A"></div></div></div><span style="width: 150px; font-size: 15px"><b>95,8 → 98,2%</b> <span style="color: #A1A1AA">· 99</span></span></div>
+    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 10px 18px; border-top: 1px solid #26262B; padding-top: 18px"><span style="width: 200px; font-size: 15px; font-weight: 700; color: #FF6B6B">OEE tổng hợp</span><div style="flex: 1 1 360px; display: flex; flex-direction: column; gap: 6px"><div class="track" style="height: 18px"><div style="width: 62.2%; background: #6B6B75"></div></div><div class="track" style="height: 18px"><div style="width: 75%; background: #E5252A"></div></div></div><span style="width: 150px; font-size: 15px"><b>62,2 → 75,0%</b> <span style="color: #A1A1AA">· 85</span></span></div>
+    <p class="p" style="font-size: 15px">OEE là tích của ba hệ số nên cải thiện một hệ số cho kết quả hạn chế. Hướng tác động: giảm dừng máy do hỏng hóc và đổi cỡ, khai thác nút cổ chai, và chuyển từ kiểm tra cuối sang phòng ngừa lỗi (ISO 9001, TQM, Lean Six Sigma, SPC). Mục tiêu lỗi: 4,2% → 1,8%.</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div style="display: flex; flex-direction: column; gap: 12px"><span class="lab">03 — Hoạch định</span><h2 class="d" style="margin: 0; font-size: 52px; line-height: 1.1">Nhu cầu mùa vụ chênh 5,6 lần</h2></div>
+  <div class="box" style="display: flex; flex-direction: column; gap: 14px">
+    <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px"><h3 style="margin: 0; font-size: 18px">Dự báo nhu cầu theo tháng năm 2027 (bộ)</h3><span style="font-size: 13px; color: #A1A1AA"><span style="display: inline-block; width: 18px; border-top: 2px dashed #F5F5F4; vertical-align: middle"></span> Công suất hiệu dụng 14.167 bộ/tháng</span></div>
+    <div style="overflow-x: auto"><div style="min-width: 640px; display: flex; flex-direction: column; gap: 14px">
+    <div style="position: relative; display: flex; gap: 8px; height: 260px; border-bottom: 1px solid #33333A; padding-top: 22px">
+      <div aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: 58.1%; border-top: 2px dashed #F5F5F4; opacity: .7"></div>
+      <div class="col"><span style="font-size: 11px; color: #A1A1AA">5.625</span><div style="width: 100%; height: 23.1%; background: #4A4A53; border-radius: 4px 4px 0 0"></div></div>
+      <div class="col"><span style="font-size: 11px; color: #A1A1AA">4.375</span><div style="width: 100%; height: 17.9%; background: #4A4A53; border-radius: 4px 4px 0 0"></div></div>
+      <div class="col"><span style="font-size: 11px; color: #A1A1AA">7.500</span><div style="width: 100%; height: 30.8%; background: #4A4A53; border-radius: 4px 4px 0 0"></div></div>
+      <div class="col"><span style="font-size: 11px; color: #A1A1AA">11.250</span><div style="width: 100%; height: 46.2%; background: #6B6B75; border-radius: 4px 4px 0 0"></div></div>
+      <div class="col"><span style="font-size: 11px; font-weight: 700">17.500</span><div style="width: 100%; height: 71.8%; background: #E5252A; border-radius: 4px 4px 0 0"></div></div>
+      <div class="col"><span style="font-size: 11px; font-weight: 700">21.875</span><div style="width: 100%; height: 89.7%; background: #E5252A; border-radius: 4px 4px 0 0"></div></div>
+      <div class="col"><span style="font-size: 11px; font-weight: 700">24.375</span><div style="width: 100%; height: 100%; background: #E5252A; border-radius: 4px 4px 0 0"></div></div>
+      <div class="col"><span style="font-size: 11px; font-weight: 700">21.250</span><div style="width: 100%; height: 87.2%; background: #E5252A; border-radius: 4px 4px 0 0"></div></div>
+      <div class="col"><span style="font-size: 11px; color: #A1A1AA">12.500</span><div style="width: 100%; height: 51.3%; background: #6B6B75; border-radius: 4px 4px 0 0"></div></div>
+      <div class="col"><span style="font-size: 11px; color: #A1A1AA">9.375</span><div style="width: 100%; height: 38.5%; background: #4A4A53; border-radius: 4px 4px 0 0"></div></div>
+      <div class="col"><span style="font-size: 11px; color: #A1A1AA">7.500</span><div style="width: 100%; height: 30.8%; background: #4A4A53; border-radius: 4px 4px 0 0"></div></div>
+      <div class="col"><span style="font-size: 11px; color: #A1A1AA">6.875</span><div style="width: 100%; height: 28.2%; background: #4A4A53; border-radius: 4px 4px 0 0"></div></div>
+    </div>
+    <div style="display: flex; gap: 8px; font-size: 12px; color: #A1A1AA; text-align: center"><span style="flex: 1">T1</span><span style="flex: 1">T2</span><span style="flex: 1">T3</span><span style="flex: 1">T4</span><span style="flex: 1">T5</span><span style="flex: 1">T6</span><span style="flex: 1">T7</span><span style="flex: 1">T8</span><span style="flex: 1">T9</span><span style="flex: 1">T10</span><span style="flex: 1">T11</span><span style="flex: 1">T12</span></div>
+    </div></div>
+    <p class="p" style="font-size: 15px">Bốn tháng 5–8 vượt công suất hiệu dụng. Chạy theo nhu cầu sẽ quá tải mùa cao điểm và nhàn rỗi phần còn lại, nên kế hoạch chọn sản xuất san bằng: tích tồn kho đệm trước mùa, giới hạn bởi sức chứa kho thành phẩm 18.500 bộ.</p>
+  </div>
+  <div style="display: flex; flex-wrap: wrap; gap: 24px">
+    <div class="box" style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 10px"><span class="lab">Dự báo</span><span class="d" style="font-size: 40px">R² = 0,979</span><p class="p" style="font-size: 15px">Xu thế y = 90.800 + 8.720t cho 134.400 bộ. Mục tiêu 150.000 bộ cần thêm 15.600 bộ từ thị phần (15,2% → 18,4%) — ràng buộc nằm ngoài khối sản xuất.</p></div>
+    <div class="box" style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 10px"><span class="lab">Bù thiếu hụt mùa cao điểm</span><span class="d" style="font-size: 40px">9.832 bộ</span><p class="p" style="font-size: 15px">Sau khi dùng hết tồn kho đệm, phần thiếu được bù bằng 4.400 bộ tăng ca và 5.900 bộ thuê ngoài có điều kiện.</p></div>
+    <div class="box" style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 10px"><span class="lab">Vật tư</span><span class="d" style="font-size: 40px">2 mã = 81%</span><p class="p" style="font-size: 15px">Phân tích ABC: 2 mã nhóm A chiếm 81% giá trị vật tư. Đặt ROP và EOQ cho từng mã để xử lý 152 giờ dừng máy do chờ nguyên vật liệu.</p></div>
+  </div>
+</section>
+
+<section class="sec">
+  <div style="display: flex; flex-direction: column; gap: 12px"><span class="lab">04 — Hiệu quả tài chính</span><h2 class="d" style="margin: 0; font-size: 52px; line-height: 1.1">Hoàn vốn ngay cả kịch bản xấu</h2></div>
+  <div style="display: flex; flex-wrap: wrap; gap: 24px">
+    <div class="box" style="flex: 1 1 480px; display: flex; flex-direction: column; gap: 16px">
+      <h3 style="margin: 0; font-size: 18px">Giá thành đơn vị (nghìn đồng/bộ)</h3>
+      <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px"><span style="width: 170px; font-size: 14px">Nguyên vật liệu</span><div style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 5px"><div class="track" style="height: 14px"><div style="width: 100%; background: #6B6B75"></div></div><div class="track" style="height: 14px"><div style="width: 97.9%; background: #E5252A"></div></div></div><span style="width: 110px; font-size: 14px"><b>715 → 700</b></span></div>
+      <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px"><span style="width: 170px; font-size: 14px">Sản xuất chung</span><div style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 5px"><div class="track" style="height: 14px"><div style="width: 24.5%; background: #6B6B75"></div></div><div class="track" style="height: 14px"><div style="width: 19.6%; background: #E5252A"></div></div></div><span style="width: 110px; font-size: 14px"><b>175 → 140</b></span></div>
+      <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px"><span style="width: 170px; font-size: 14px">Nhân công trực tiếp</span><div style="flex: 1 1 220px; display: flex; flex-direction: column; gap: 5px"><div class="track" style="height: 14px"><div style="width: 16.8%; background: #6B6B75"></div></div><div class="track" style="height: 14px"><div style="width: 15.4%; background: #E5252A"></div></div></div><span style="width: 110px; font-size: 14px"><b>120 → 110</b></span></div>
+      <p class="p" style="font-size: 15px">Ngân sách sản xuất 142,5 tỷ tăng 13,4% trong khi sản lượng tăng 20,6%. Nguồn giảm lớn nhất là phân bổ định phí trên sản lượng cao hơn (−20.100 đ/bộ). Biên lợi nhuận gộp dòng EDS: 19,2% → 24,0%.</p>
+    </div>
+    <div class="box" style="flex: 1 1 480px; display: flex; flex-direction: column; gap: 16px">
+      <h3 style="margin: 0; font-size: 18px">Thời gian hoàn vốn khoản đầu tư 12 tỷ (tháng)</h3>
+      <div style="display: flex; flex-direction: column; gap: 6px"><span style="font-size: 14px">Đạt cả sản lượng và giá thành · lợi ích 15,14 tỷ · ROI 126,2%</span><div style="display: flex; align-items: center; gap: 14px"><div class="track"><div style="width: 49.2%; background: #E5252A"></div></div><b style="width: 44px; text-align: right">9,5</b></div></div>
+      <div style="display: flex; flex-direction: column; gap: 6px"><span style="font-size: 14px">Đạt 70% mức ước tính · 10,60 tỷ · ROI 88,3%</span><div style="display: flex; align-items: center; gap: 14px"><div class="track"><div style="width: 70.5%; background: #FF8A8A"></div></div><b style="width: 44px; text-align: right">13,6</b></div></div>
+      <div style="display: flex; flex-direction: column; gap: 6px"><span style="font-size: 14px">Chỉ đạt giá thành, sản lượng giữ nguyên · 7,46 tỷ · ROI 62,2%</span><div style="display: flex; align-items: center; gap: 14px"><div class="track"><div style="width: 100%; background: #8A8A94"></div></div><b style="width: 44px; text-align: right">19,3</b></div></div>
+      <p class="p" style="font-size: 15px">Rủi ro lớn nhất nằm ngoài nhà máy: nếu giá thép và ván MFC cùng tăng 10%, chi phí tăng 8,70 tỷ gần xóa hết 9,00 tỷ tiết kiệm từ cải tiến — hiệu quả vận hành phụ thuộc cả vào năng lực mua hàng.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div style="display: flex; flex-direction: column; gap: 12px"><span class="lab">05 — Trích từ báo cáo gốc</span><h2 class="d" style="margin: 0; font-size: 52px; line-height: 1.1">Một số hình phân tích</h2></div>
+  <div style="display: flex; flex-wrap: wrap; gap: 24px">
+    <figure style="margin: 0; flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 10px"><img src="img/edu-000.webp" alt="Sơ đồ dây chuyền và nút cổ chai sơn tĩnh điện" style="width: 100%; height: auto; border-radius: 12px; display: block"><figcaption class="src">Dây chuyền 9 công đoạn — nút cổ chai ở sơn tĩnh điện</figcaption></figure>
+    <figure style="margin: 0; flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 10px"><img src="img/edu-003.webp" alt="Sơ đồ xương cá nguyên nhân OEE thấp" style="width: 100%; height: auto; border-radius: 12px; display: block"><figcaption class="src">Sơ đồ nhân quả 6M — nguyên nhân OEE 62,2%</figcaption></figure>
+    <figure style="margin: 0; flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 10px"><img src="img/edu-013.webp" alt="Biểu đồ điều chỉnh công suất theo mùa" style="width: 100%; height: auto; border-radius: 12px; display: block"><figcaption class="src">Chiến lược sản xuất san bằng theo tháng</figcaption></figure>
+  </div>
+  <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; border-top: 1px solid #26262B; padding-top: 28px">
+    <a href="index.html" style="text-decoration: none; font-weight: 600; color: #D4D4D8">← Tất cả dự án</a>
+    <a href="vinamilk.html" style="background: #E5252A; color: #FFFFFF; text-decoration: none; font-weight: 700; padding: 14px 24px; border-radius: 999px">Dự án tiếp theo: Vinamilk →</a>
+  </div>
+</section>
+
+</div>
+
+<script src="motion.js"></script>
+</body>
+</html>

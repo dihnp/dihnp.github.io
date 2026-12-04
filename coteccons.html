@@ -1,0 +1,231 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Case study – Tối ưu chi phí mua hàng Coteccons</title>
+<meta name="description" content="Portfolio của Trần Đình Phúc – sinh viên Logistics & Quản lý chuỗi cung ứng, UTH.">
+<link rel="canonical" href="https://dihnp.github.io/coteccons.html">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dihnp.github.io/coteccons.html">
+<meta property="og:title" content="Portfolio – Trần Đình Phúc">
+<meta property="og:description" content="Portfolio của Trần Đình Phúc – sinh viên Logistics & Quản lý chuỗi cung ứng, UTH.">
+<meta property="og:image" content="https://dihnp.github.io/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0B0B0D}
+a{color:#F5F5F4}a:hover{color:#FF6B6B}
+.d{font-family:'Anton',Impact,sans-serif;text-transform:uppercase;font-weight:400;letter-spacing:.01em}
+.lab{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#FF6B6B}
+.box{box-sizing:border-box;background:#141417;border:1px solid #26262B;border-radius:16px;padding:32px;min-width:0}
+.sec{max-width:1280px;margin:0 auto;padding:96px 32px 0;display:flex;flex-direction:column;gap:36px}
+.track{flex:1;height:26px;background:#1C1C21;border-radius:6px;overflow:hidden;display:flex}
+.p{margin:0;font-size:16px;line-height:1.75;color:#B4B4BC}
+.src{font-size:13px;color:#8A8A94;margin:0}
+@media (prefers-reduced-motion: reduce){.rise,.mq{animation:none!important}.card:hover{transform:none}}
+</style>
+<link rel="stylesheet" href="motion.css">
+</head>
+<body>
+<div style="font-family: 'Be Vietnam Pro', system-ui, sans-serif; color: #F5F5F4; background: #0B0B0D; width: 100%; min-height: 100vh; padding-bottom: 96px">
+
+<nav style="position: sticky; top: 0; z-index: 10; background: rgba(11,11,13,0.85); backdrop-filter: blur(10px); border-bottom: 1px solid #1E1E22">
+  <div style="max-width: 1280px; margin: 0 auto; padding: 16px 32px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center">
+    <a href="index.html" style="text-decoration: none; color: #D4D4D8; font-size: 15px; font-weight: 600">← Về trang chính</a>
+    <span style="display: flex; align-items: center; gap: 20px"><a href="coteccons-en.html" aria-label="View in English" style="text-decoration: none; color: #D4D4D8; font-size: 13px; font-weight: 700; border: 1px solid #3F3F46; padding: 7px 12px; border-radius: 999px">EN</a><span class="d" style="font-size: 22px">PHÚC<span style="color: #E5252A">.</span></span></span>
+  </div>
+</nav>
+
+<header style="max-width: 1280px; margin: 0 auto; padding: 88px 32px 0; display: flex; flex-direction: column; gap: 28px">
+  <span class="lab">Case study 01 · Quản trị thu mua · 09/2026 · Điểm 9.0/10</span>
+  <h1 class="d" style="margin: 0; font-size: clamp(52px, 7vw, 104px); line-height: 1.05">Tối ưu chi phí<br><span style="color: #E5252A">mua hàng dự án xây dựng.</span></h1>
+  <p class="p" style="font-size: 19px; max-width: 760px">Coteccons làm tổng thầu xây nhà máy linh kiện điện tử tại KCN VSIP III, Bình Dương. Bài toán: giảm 11% chi phí mua vật tư mà vẫn giữ chất lượng và tiến độ — không bằng cách ép giá nhà cung cấp, mà bằng dữ liệu và quy trình.</p>
+  <p class="src">Dự án học thuật theo tình huống giả định của đề tài; số liệu dùng để minh họa phương pháp.</p>
+  <div style="display: flex; flex-wrap: wrap; gap: 16px; padding-top: 8px">
+    <div class="box" style="flex: 1 1 220px; padding: 24px"><span class="d" style="font-size: 44px">50 tỷ</span><p class="src" style="color: #A1A1AA; padding-top: 6px">Giá trị hợp đồng</p></div>
+    <div class="box" style="flex: 1 1 220px; padding: 24px"><span class="d" style="font-size: 44px">30 tỷ</span><p class="src" style="color: #A1A1AA; padding-top: 6px">Chi phí vật tư (60% tổng chi phí)</p></div>
+    <div class="box" style="flex: 1 1 220px; padding: 24px"><span class="d" style="font-size: 44px">8 tháng</span><p class="src" style="color: #A1A1AA; padding-top: 6px">Thời gian thi công</p></div>
+    <div class="box" style="flex: 1 1 220px; padding: 24px; background: #E5252A; border-color: #E5252A"><span class="d" style="font-size: 44px; color: #FFFFFF">−3,3 tỷ</span><p class="src" style="color: #FFFFFF; padding-top: 6px">Mục tiêu tiết kiệm (−11%)</p></div>
+  </div>
+  <div style="display: flex; flex-wrap: wrap; gap: 8px 28px; font-size: 14px; color: #A1A1AA; border-top: 1px solid #26262B; padding-top: 20px">
+    <span><b style="color: #F5F5F4">Vai trò:</b> Tham gia toàn bộ dự án; trực tiếp phụ trách Chương 2</span>
+    <span><b style="color: #F5F5F4">Công cụ:</b> Spend analysis · Pareto · ABC · Fishbone · SWOT · Kraljic · Scorecard · TCO</span>
+  </div>
+</header>
+
+<section style="max-width: 1280px; margin: 0 auto; padding: 56px 32px 0">
+  <div class="box" style="display: flex; flex-direction: column; gap: 26px; border-color: #3F3F46">
+    <h2 class="d" style="margin: 0; font-size: 30px">Tóm tắt nhanh</h2>
+    <div style="display: flex; flex-wrap: wrap; gap: 26px 36px">
+      <div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 8px"><span class="lab">Bối cảnh</span><span style="font-size: 15px; line-height: 1.65; color: #E4E4E7">Tổng thầu xây nhà máy 50 tỷ, vật tư chiếm 30 tỷ (60%). Mua hàng dựa trên kinh nghiệm, chưa có dữ liệu giá và tiêu chí đánh giá nhà cung cấp.</span></div>
+      <div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 8px"><span class="lab">Việc tôi làm</span><span style="font-size: 15px; line-height: 1.65; color: #E4E4E7">Tham gia toàn bộ dự án; trực tiếp phụ trách Chương 2 – phân tích thực trạng mua hàng: quy trình AS-IS, phân tích chi tiêu, Pareto/ABC và sơ đồ nguyên nhân.</span></div>
+      <div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 8px"><span class="lab">Kết quả</span><span style="font-size: 15px; line-height: 1.65; color: #E4E4E7">Chỉ ra 3 nhóm vật tư chiếm 75% chi tiêu; lộ trình 90 ngày nhắm tiết kiệm 3,3 tỷ (−11%), ROI ≈ 633%. Điểm 9.0/10.</span></div>
+      <div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 8px"><span class="lab">Kỹ năng thể hiện</span><span style="font-size: 15px; line-height: 1.65; color: #E4E4E7">Phân tích chi tiêu · ABC · Kraljic · TCO · Scorecard nhà cung cấp</span></div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 8px; padding-top: 20px; border-top: 1px solid #33333A"><span class="lab">Nếu làm lại, tôi sẽ</span><span style="font-size: 16px; line-height: 1.65; color: #F5F5F4">Thu thập báo giá thật từ ít nhất 3 nhà cung cấp thép và xi măng để kiểm chứng mức giảm 11%, thay vì dựa hoàn toàn vào số liệu giả định.</span></div>
+  </div>
+</section>
+
+<section class="sec">
+  <div style="display: flex; flex-direction: column; gap: 12px"><span class="lab">01 — Bối cảnh</span><h2 class="d" style="margin: 0; font-size: 52px; line-height: 1.1">Vật tư là đòn bẩy lớn nhất</h2></div>
+  <div style="display: flex; flex-wrap: wrap; gap: 24px">
+    <div class="box" style="flex: 999 1 560px; display: flex; flex-direction: column; gap: 20px">
+      <h3 style="margin: 0; font-size: 18px">Cơ cấu chi phí dự án (tỷ đồng)</h3>
+      <div style="display: flex; height: 56px; border-radius: 8px; overflow: hidden">
+        <div style="width: 60%; background: #E5252A; display: flex; align-items: center; padding-left: 14px; font-weight: 700">Vật tư 30 · 60%</div>
+        <div style="width: 20%; background: #5B5B66; display: flex; align-items: center; padding-left: 10px; font-size: 14px; font-weight: 600">Nhân công 20%</div>
+        <div style="width: 10%; background: #44444D"></div>
+        <div style="width: 6%; background: #34343B"></div>
+        <div style="width: 4%; background: #26262B"></div>
+      </div>
+      <div style="display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 14px; color: #B4B4BC">
+        <span>Nhân công 10 tỷ</span><span>Máy móc &amp; thiết bị 5 tỷ (10%)</span><span>Quản lý 3 tỷ (6%)</span><span>Dự phòng 2 tỷ (4%)</span>
+      </div>
+      <p class="p">Vật tư chiếm 60% chi phí, nên đây là khoản mục ưu tiên tối ưu. Giảm 11% trên 30 tỷ tương đương 3,3 tỷ đồng — kéo chi phí vật tư xuống 26,7 tỷ.</p>
+    </div>
+    <div class="box" style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 14px">
+      <h3 style="margin: 0; font-size: 18px">Quy trình hiện tại: đủ bước, thiếu dữ liệu</h3>
+      <p class="p" style="font-size: 15px">Quy trình 9 bước từ PR đến đánh giá sau đơn hàng, nhưng vận hành chủ yếu dựa trên kinh nghiệm. Năm hạn chế chính:</p>
+      <span style="font-size: 15px; line-height: 1.5; padding-top: 10px; border-top: 1px solid #26262B">Chưa có cơ sở dữ liệu giá thị trường</span>
+      <span style="font-size: 15px; line-height: 1.5; padding-top: 10px; border-top: 1px solid #26262B">Phụ thuộc nhà cung cấp truyền thống</span>
+      <span style="font-size: 15px; line-height: 1.5; padding-top: 10px; border-top: 1px solid #26262B">Chưa đấu thầu cạnh tranh gói lớn</span>
+      <span style="font-size: 15px; line-height: 1.5; padding-top: 10px; border-top: 1px solid #26262B">Đánh giá nhà cung cấp cảm tính, thiếu KPI</span>
+      <span style="font-size: 15px; line-height: 1.5; padding-top: 10px; border-top: 1px solid #26262B">Chọn theo giá mua, chưa tính TCO</span>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div style="display: flex; flex-direction: column; gap: 12px"><span class="lab">02 — Phân tích chi tiêu</span><h2 class="d" style="margin: 0; font-size: 52px; line-height: 1.1">3 nhóm vật tư = 75% chi tiêu</h2></div>
+  <div style="display: flex; flex-wrap: wrap; gap: 24px">
+    <div class="box" style="flex: 999 1 640px; display: flex; flex-direction: column; gap: 14px">
+      <div style="display: flex; justify-content: space-between; gap: 12px; flex-wrap: wrap"><h3 style="margin: 0; font-size: 18px">Giá trị mua theo nhóm vật tư (tỷ đồng) · Pareto &amp; ABC</h3><span style="font-size: 13px; color: #A1A1AA">% tích lũy ở cột phải</span></div>
+      <div style="display: flex; align-items: center; gap: 14px"><span style="width: 150px; font-size: 14px">Thép (Hòa Phát)</span><span style="width: 26px; font-weight: 700; color: #FF6B6B">A</span><div class="track"><div style="width: 100%; background: #E5252A"></div></div><span style="width: 44px; text-align: right; font-weight: 700">12,0</span><span style="width: 54px; text-align: right; color: #A1A1AA; font-size: 14px">40%</span></div>
+      <div style="display: flex; align-items: center; gap: 14px"><span style="width: 150px; font-size: 14px">Xi măng (INSEE)</span><span style="width: 26px; font-weight: 700; color: #FF6B6B">A</span><div class="track"><div style="width: 50%; background: #E5252A"></div></div><span style="width: 44px; text-align: right; font-weight: 700">6,0</span><span style="width: 54px; text-align: right; color: #A1A1AA; font-size: 14px">60%</span></div>
+      <div style="display: flex; align-items: center; gap: 14px"><span style="width: 150px; font-size: 14px">Thiết bị điện</span><span style="width: 26px; font-weight: 700; color: #FF6B6B">A</span><div class="track"><div style="width: 37.5%; background: #E5252A"></div></div><span style="width: 44px; text-align: right; font-weight: 700">4,5</span><span style="width: 54px; text-align: right; color: #A1A1AA; font-size: 14px">75%</span></div>
+      <div style="display: flex; align-items: center; gap: 14px"><span style="width: 150px; font-size: 14px">Cấp thoát nước</span><span style="width: 26px; font-weight: 700; color: #D4D4D8">B</span><div class="track"><div style="width: 25%; background: #8A8A94"></div></div><span style="width: 44px; text-align: right; font-weight: 700">3,0</span><span style="width: 54px; text-align: right; color: #A1A1AA; font-size: 14px">85%</span></div>
+      <div style="display: flex; align-items: center; gap: 14px"><span style="width: 150px; font-size: 14px">Vật tư phụ, bulông</span><span style="width: 26px; font-weight: 700; color: #8A8A94">C</span><div class="track"><div style="width: 20.8%; background: #4A4A53"></div></div><span style="width: 44px; text-align: right; font-weight: 700">2,5</span><span style="width: 54px; text-align: right; color: #A1A1AA; font-size: 14px">93%</span></div>
+      <div style="display: flex; align-items: center; gap: 14px"><span style="width: 150px; font-size: 14px">Sơn công nghiệp</span><span style="width: 26px; font-weight: 700; color: #D4D4D8">B</span><div class="track"><div style="width: 16.7%; background: #8A8A94"></div></div><span style="width: 44px; text-align: right; font-weight: 700">2,0</span><span style="width: 54px; text-align: right; color: #A1A1AA; font-size: 14px">100%</span></div>
+      <div style="display: flex; flex-wrap: wrap; gap: 8px 24px; font-size: 13px; color: #A1A1AA; padding-top: 6px"><span><b style="color: #FF6B6B">A</b> 22,5 tỷ · 75% — kiểm soát chặt, đấu thầu, hợp đồng khung</span><span><b style="color: #D4D4D8">B</b> 5,0 tỷ · 16,7% — tối thiểu 3 báo giá</span><span><b>C</b> 2,5 tỷ · 8,3% — đơn giản hóa, tự động hóa</span></div>
+    </div>
+    <div class="box" style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 16px; justify-content: center">
+      <span class="d" style="font-size: 72px; line-height: 1; color: #E5252A">225 tr</span>
+      <p class="p" style="font-size: 15px">Chỉ cần giảm 1% giá trị nhóm A đã tiết kiệm khoảng 225 triệu đồng. Thép và xi măng chiếm 60% ngân sách — tối ưu 10% ở hai nhóm này là 1,8 tỷ.</p>
+    </div>
+  </div>
+
+  <div style="display: flex; flex-wrap: wrap; gap: 24px">
+    <div class="box" style="flex: 999 1 560px; display: flex; flex-direction: column; gap: 16px">
+      <h3 style="margin: 0; font-size: 18px">Ma trận Kraljic — chiến lược theo từng danh mục</h3>
+      <div style="display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 10px">
+        <div style="background: #E5252A; border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 6px"><span class="d" style="font-size: 22px">Leverage</span><b style="font-size: 15px">Thép, xi măng</b><span style="font-size: 14px; line-height: 1.55">Đấu thầu cạnh tranh, đàm phán giá, hợp đồng khung — tiềm năng tiết kiệm cao nhất</span></div>
+        <div style="background: #26262B; border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 6px"><span class="d" style="font-size: 22px">Strategic</span><b style="font-size: 15px">Thiết bị điện Schneider</b><span style="font-size: 14px; line-height: 1.55; color: #D4D4D8">Hợp tác dài hạn, quản trị quan hệ nhà cung cấp (SRM)</span></div>
+        <div style="background: #1C1C21; border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 6px"><span class="d" style="font-size: 22px">Non-critical</span><b style="font-size: 15px">Bulông, phụ kiện</b><span style="font-size: 14px; line-height: 1.55; color: #D4D4D8">Chuẩn hóa danh mục, gộp đơn, tự động hóa</span></div>
+        <div style="background: #1C1C21; border-radius: 12px; padding: 20px; display: flex; flex-direction: column; gap: 6px"><span class="d" style="font-size: 22px">Bottleneck</span><b style="font-size: 15px">Thiết bị chuyên dụng, sơn</b><span style="font-size: 14px; line-height: 1.55; color: #D4D4D8">Nguồn dự phòng, tồn kho an toàn, cam kết giao hàng</span></div>
+      </div>
+      <p class="src">Trục dọc: tác động lợi nhuận (cao → thấp) · Trục ngang: rủi ro nguồn cung (thấp → cao)</p>
+    </div>
+    <div class="box" style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 14px">
+      <h3 style="margin: 0; font-size: 18px">Nguyên nhân gốc (Fishbone)</h3>
+      <span style="font-size: 15px; line-height: 1.5"><b style="color: #FF6B6B">Con người</b> — kỹ năng đàm phán, thiếu thông tin giá</span>
+      <span style="font-size: 15px; line-height: 1.5"><b style="color: #FF6B6B">Quy trình</b> — chưa chuẩn tiêu chí NCC, chưa đấu thầu</span>
+      <span style="font-size: 15px; line-height: 1.5"><b style="color: #FF6B6B">Nhà cung cấp</b> — phụ thuộc NCC cũ, thiếu nguồn dự phòng</span>
+      <span style="font-size: 15px; line-height: 1.5"><b style="color: #FF6B6B">Công nghệ</b> — chưa có e-procurement, dữ liệu rời rạc</span>
+      <span style="font-size: 15px; line-height: 1.5"><b style="color: #FF6B6B">Thị trường</b> — giá thép, xi măng, nhiên liệu biến động</span>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div style="display: flex; flex-direction: column; gap: 12px"><span class="lab">03 — Giải pháp</span><h2 class="d" style="margin: 0; font-size: 52px; line-height: 1.1">Chọn nhà cung cấp theo tổng chi phí</h2></div>
+  <div style="display: flex; flex-wrap: wrap; gap: 24px">
+    <div class="box" style="flex: 1 1 400px; display: flex; flex-direction: column; gap: 14px">
+      <h3 style="margin: 0; font-size: 18px">Supplier Scorecard — trọng số tiêu chí</h3>
+      <div style="display: flex; align-items: center; gap: 14px"><span style="width: 120px; font-size: 14px">Giá</span><div class="track"><div style="width: 100%; background: #E5252A"></div></div><span style="width: 44px; text-align: right; font-weight: 700">35%</span></div>
+      <div style="display: flex; align-items: center; gap: 14px"><span style="width: 120px; font-size: 14px">Chất lượng</span><div class="track"><div style="width: 85.7%; background: #E5252A"></div></div><span style="width: 44px; text-align: right; font-weight: 700">30%</span></div>
+      <div style="display: flex; align-items: center; gap: 14px"><span style="width: 120px; font-size: 14px">Giao hàng</span><div class="track"><div style="width: 42.9%; background: #8A8A94"></div></div><span style="width: 44px; text-align: right; font-weight: 700">15%</span></div>
+      <div style="display: flex; align-items: center; gap: 14px"><span style="width: 120px; font-size: 14px">Dịch vụ</span><div class="track"><div style="width: 28.6%; background: #8A8A94"></div></div><span style="width: 44px; text-align: right; font-weight: 700">10%</span></div>
+      <div style="display: flex; align-items: center; gap: 14px"><span style="width: 120px; font-size: 14px">Năng lực tài chính</span><div class="track"><div style="width: 28.6%; background: #8A8A94"></div></div><span style="width: 44px; text-align: right; font-weight: 700">10%</span></div>
+      <p class="src" style="padding-top: 4px">Áp dụng cùng quy trình RFQ tối thiểu 3 báo giá và đấu thầu cạnh tranh cho gói lớn.</p>
+    </div>
+    <div class="box" style="flex: 1 1 520px; display: flex; flex-direction: column; gap: 18px">
+      <h3 style="margin: 0; font-size: 18px">So sánh TCO một gói vật tư lớn (tỷ đồng)</h3>
+      <div style="display: flex; flex-wrap: wrap; gap: 16px">
+        <div style="flex: 1 1 200px; border: 2px solid #E5252A; border-radius: 12px; padding: 18px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 13px; color: #A1A1AA">Nhà cung cấp A · được chọn</span><span class="d" style="font-size: 40px">18,1</span><span style="font-size: 14px; color: #D4D4D8">Giá mua 17,0 + phát sinh 1,1</span></div>
+        <div style="flex: 1 1 200px; border: 1px solid #33333A; border-radius: 12px; padding: 18px; display: flex; flex-direction: column; gap: 4px"><span style="font-size: 13px; color: #A1A1AA">Nhà cung cấp B</span><span class="d" style="font-size: 40px; color: #A1A1AA">19,2</span><span style="font-size: 14px; color: #D4D4D8">Giá mua 16,8 + phát sinh 2,4</span></div>
+      </div>
+      <span style="font-size: 14px; color: #D4D4D8">Chi phí phát sinh ngoài giá mua</span>
+      <div style="display: flex; align-items: center; gap: 14px"><span style="width: 24px; font-weight: 700">A</span><div class="track" style="height: 30px"><div style="width: 33.3%; background: #E5252A"></div><div style="width: 8.3%; background: #FF8A8A"></div><div style="width: 4.2%; background: #FFC2C2"></div></div><span style="width: 36px; text-align: right; font-weight: 700">1,1</span></div>
+      <div style="display: flex; align-items: center; gap: 14px"><span style="width: 24px; font-weight: 700">B</span><div class="track" style="height: 30px"><div style="width: 54.2%; background: #E5252A"></div><div style="width: 20.8%; background: #FF8A8A"></div><div style="width: 25%; background: #FFC2C2"></div></div><span style="width: 36px; text-align: right; font-weight: 700">2,4</span></div>
+      <div style="display: flex; flex-wrap: wrap; gap: 6px 20px; font-size: 13px; color: #A1A1AA"><span><span style="display: inline-block; width: 10px; height: 10px; background: #E5252A; border-radius: 2px"></span> Logistics</span><span><span style="display: inline-block; width: 10px; height: 10px; background: #FF8A8A; border-radius: 2px"></span> Kiểm tra</span><span><span style="display: inline-block; width: 10px; height: 10px; background: #FFC2C2; border-radius: 2px"></span> Hàng lỗi</span></div>
+      <p class="p" style="font-size: 15px">B rẻ hơn 200 triệu ở giá mua, nhưng logistics, kiểm tra và hàng lỗi khiến TCO cao hơn 1,1 tỷ. Quyết định: chọn A.</p>
+    </div>
+  </div>
+  <div style="display: flex; flex-wrap: wrap; gap: 24px">
+    <div class="box" style="flex: 1 1 280px; display: flex; flex-direction: column; gap: 10px"><span class="lab">Chuẩn hóa vật tư</span><span class="d" style="font-size: 44px">15 → 8 mã</span><p class="p" style="font-size: 15px">Gộp mã trùng chức năng, thống nhất tiêu chuẩn kỹ thuật để tăng sức đàm phán và giảm tồn kho.</p></div>
+    <div class="box" style="flex: 1 1 280px; display: flex; flex-direction: column; gap: 10px"><span class="lab">Tối ưu logistics</span><span class="d" style="font-size: 44px">Milk run · JIT</span><p class="p" style="font-size: 15px">Kết hợp milk run, cross docking và JIT để giảm chuyến xe, tồn kho và giao đúng tiến độ thi công.</p></div>
+    <div class="box" style="flex: 1 1 280px; display: flex; flex-direction: column; gap: 10px"><span class="lab">Hợp đồng &amp; đàm phán</span><span class="d" style="font-size: 44px">Net 45–60</span><p class="p" style="font-size: 15px">Hợp đồng khung chốt giá; đàm phán chiết khấu sản lượng, MOQ, Incoterms, lead time và kéo dài thanh toán.</p></div>
+  </div>
+</section>
+
+<section class="sec">
+  <div style="display: flex; flex-direction: column; gap: 12px"><span class="lab">04 — Kết quả kỳ vọng</span><h2 class="d" style="margin: 0; font-size: 52px; line-height: 1.1">3,3 tỷ tiết kiệm · ROI ≈ 633%</h2></div>
+  <div style="display: flex; flex-wrap: wrap; gap: 24px">
+    <div class="box" style="flex: 999 1 560px; display: flex; flex-direction: column; gap: 14px">
+      <h3 style="margin: 0; font-size: 18px">Giá trị tiết kiệm theo giải pháp (tỷ đồng)</h3>
+      <div style="display: flex; align-items: center; gap: 14px"><span style="width: 160px; font-size: 14px">Đàm phán giá</span><div class="track"><div style="width: 100%; background: #E5252A"></div></div><span style="width: 40px; text-align: right; font-weight: 700">1,2</span><span style="width: 44px; text-align: right; color: #A1A1AA; font-size: 14px">36%</span></div>
+      <div style="display: flex; align-items: center; gap: 14px"><span style="width: 160px; font-size: 14px">Đấu thầu cạnh tranh</span><div class="track"><div style="width: 66.7%; background: #E5252A"></div></div><span style="width: 40px; text-align: right; font-weight: 700">0,8</span><span style="width: 44px; text-align: right; color: #A1A1AA; font-size: 14px">24%</span></div>
+      <div style="display: flex; align-items: center; gap: 14px"><span style="width: 160px; font-size: 14px">Tối ưu logistics</span><div class="track"><div style="width: 41.7%; background: #8A8A94"></div></div><span style="width: 40px; text-align: right; font-weight: 700">0,5</span><span style="width: 44px; text-align: right; color: #A1A1AA; font-size: 14px">15%</span></div>
+      <div style="display: flex; align-items: center; gap: 14px"><span style="width: 160px; font-size: 14px">Chuẩn hóa vật tư</span><div class="track"><div style="width: 33.3%; background: #8A8A94"></div></div><span style="width: 40px; text-align: right; font-weight: 700">0,4</span><span style="width: 44px; text-align: right; color: #A1A1AA; font-size: 14px">12%</span></div>
+      <div style="display: flex; align-items: center; gap: 14px"><span style="width: 160px; font-size: 14px">Hợp đồng khung</span><div class="track"><div style="width: 33.3%; background: #8A8A94"></div></div><span style="width: 40px; text-align: right; font-weight: 700">0,4</span><span style="width: 44px; text-align: right; color: #A1A1AA; font-size: 14px">12%</span></div>
+    </div>
+    <div class="box" style="flex: 1 1 320px; display: flex; flex-direction: column; gap: 12px">
+      <h3 style="margin: 0; font-size: 18px">Hiệu quả đầu tư</h3>
+      <div style="display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid #26262B; font-size: 15px"><span style="color: #B4B4BC">Chi phí triển khai</span><b>450 triệu</b></div>
+      <div style="display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid #26262B; font-size: 15px"><span style="color: #B4B4BC">Tiết kiệm mục tiêu</span><b>3,3 tỷ</b></div>
+      <div style="display: flex; justify-content: space-between; padding: 10px 0; border-bottom: 1px solid #26262B; font-size: 15px"><span style="color: #B4B4BC">Tiết kiệm ròng</span><b>2,85 tỷ</b></div>
+      <span class="d" style="font-size: 64px; line-height: 1.1; color: #E5252A; padding-top: 8px">ROI 633%</span>
+      <p class="src">Mỗi đồng đầu tư cho quản trị thu mua mang lại hơn 6 đồng tiết kiệm.</p>
+    </div>
+  </div>
+  <div class="box" style="display: flex; flex-direction: column; gap: 6px">
+    <h3 style="margin: 0 0 10px; font-size: 18px">KPI mua hàng: hiện trạng → mục tiêu</h3>
+    <div style="display: flex; flex-wrap: wrap; gap: 16px">
+      <div style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 4px; padding: 14px 0; border-top: 2px solid #E5252A"><span style="font-size: 13px; color: #A1A1AA">Cost saving</span><span style="font-size: 22px; font-weight: 700">0% → ≥11%</span></div>
+      <div style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 4px; padding: 14px 0; border-top: 2px solid #E5252A"><span style="font-size: 13px; color: #A1A1AA">Lead time</span><span style="font-size: 22px; font-weight: 700">20 → ≤15 ngày</span></div>
+      <div style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 4px; padding: 14px 0; border-top: 2px solid #E5252A"><span style="font-size: 13px; color: #A1A1AA">Giao đúng hạn</span><span style="font-size: 22px; font-weight: 700">85% → ≥98%</span></div>
+      <div style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 4px; padding: 14px 0; border-top: 2px solid #E5252A"><span style="font-size: 13px; color: #A1A1AA">Tỷ lệ hàng lỗi</span><span style="font-size: 22px; font-weight: 700">3% → ≤1%</span></div>
+      <div style="flex: 1 1 180px; display: flex; flex-direction: column; gap: 4px; padding: 14px 0; border-top: 2px solid #E5252A"><span style="font-size: 13px; color: #A1A1AA">Top 5 NCC chiến lược</span><span style="font-size: 22px; font-weight: 700">100% ≥ 80 điểm</span></div>
+    </div>
+  </div>
+  <div style="display: flex; flex-wrap: wrap; gap: 24px">
+    <div class="box" style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 10px"><span class="lab">Ngày 0–30</span><span style="font-size: 20px; font-weight: 700">Khởi động &amp; chuẩn hóa dữ liệu</span><p class="p" style="font-size: 15px">Lập ban dự án, rà soát dữ liệu, phân loại vật tư, xây tiêu chí scorecard.</p></div>
+    <div class="box" style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 10px"><span class="lab">Ngày 31–60</span><span style="font-size: 20px; font-weight: 700">Sourcing &amp; đàm phán</span><p class="p" style="font-size: 15px">Phát hành RFQ, đấu thầu và chấm điểm nhà cung cấp, đàm phán giá, lead time, thanh toán.</p></div>
+    <div class="box" style="flex: 1 1 300px; display: flex; flex-direction: column; gap: 10px"><span class="lab">Ngày 61–90</span><span style="font-size: 20px; font-weight: 700">Tối ưu TCO &amp; công nghệ</span><p class="p" style="font-size: 15px">Chốt nhà cung cấp theo TCO, ký hợp đồng khung, dựng dashboard ERP/Power BI.</p></div>
+  </div>
+</section>
+
+<section class="sec">
+  <div style="display: flex; flex-direction: column; gap: 12px"><span class="lab">05 — Trích từ báo cáo gốc</span><h2 class="d" style="margin: 0; font-size: 52px; line-height: 1.1">Một số trang phân tích</h2></div>
+  <div style="display: flex; flex-wrap: wrap; gap: 24px">
+    <figure style="margin: 0; flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 10px"><img src="img/cot-slide-12.webp" alt="Trang báo cáo: biểu đồ Pareto chi tiêu mua hàng" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid #26262B; display: block"><figcaption class="src">Biểu đồ Pareto chi tiêu mua hàng</figcaption></figure>
+    <figure style="margin: 0; flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 10px"><img src="img/cot-slide-14.webp" alt="Trang báo cáo: sơ đồ xương cá nguyên nhân chi phí" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid #26262B; display: block"><figcaption class="src">Sơ đồ Fishbone — nguyên nhân chi phí chưa tối ưu</figcaption></figure>
+    <figure style="margin: 0; flex: 1 1 360px; min-width: 0; display: flex; flex-direction: column; gap: 10px"><img src="img/cot-slide-16.webp" alt="Trang báo cáo: ma trận Kraljic" style="width: 100%; height: auto; border-radius: 12px; border: 1px solid #26262B; display: block"><figcaption class="src">Ma trận Kraljic phân loại danh mục vật tư</figcaption></figure>
+  </div>
+  <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; border-top: 1px solid #26262B; padding-top: 28px">
+    <a href="index.html" style="text-decoration: none; font-weight: 600; color: #D4D4D8">← Tất cả dự án</a>
+    <a href="edudesk.html" style="background: #E5252A; color: #FFFFFF; text-decoration: none; font-weight: 700; padding: 14px 24px; border-radius: 999px">Dự án tiếp theo: EduDesk →</a>
+  </div>
+</section>
+
+</div>
+
+<script src="motion.js"></script>
+</body>
+</html>

@@ -1,0 +1,179 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Case study – Tối ưu chính sách tồn kho Vinamilk</title>
+<meta name="description" content="Portfolio của Trần Đình Phúc – sinh viên Logistics & Quản lý chuỗi cung ứng, UTH.">
+<link rel="canonical" href="https://dihnp.github.io/vinamilk.html">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dihnp.github.io/vinamilk.html">
+<meta property="og:title" content="Portfolio – Trần Đình Phúc">
+<meta property="og:description" content="Portfolio của Trần Đình Phúc – sinh viên Logistics & Quản lý chuỗi cung ứng, UTH.">
+<meta property="og:image" content="https://dihnp.github.io/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Anton&amp;family=Be+Vietnam+Pro:wght@400;500;600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#0B0B0D}
+a{color:#F5F5F4}a:hover{color:#FF6B6B}
+.d{font-family:'Anton',Impact,sans-serif;text-transform:uppercase;font-weight:400;letter-spacing:.01em}
+.lab{font-size:12px;font-weight:600;letter-spacing:.16em;text-transform:uppercase;color:#FF6B6B}
+.box{box-sizing:border-box;background:#141417;border:1px solid #26262B;border-radius:16px;padding:32px;min-width:0}
+.sec{max-width:1280px;margin:0 auto;padding:96px 32px 0;display:flex;flex-direction:column;gap:36px}
+.track{flex:1;height:26px;background:#1C1C21;border-radius:6px;overflow:hidden;display:flex}
+.p{margin:0;font-size:16px;line-height:1.75;color:#B4B4BC}
+.src{font-size:13px;color:#8A8A94;margin:0}
+.col{flex:1;display:flex;flex-direction:column;justify-content:flex-end;align-items:center;gap:6px;height:100%}
+.kv{display:flex;justify-content:space-between;gap:12px;padding:9px 0;border-bottom:1px solid #26262B;font-size:14px}
+@media (prefers-reduced-motion: reduce){.rise,.mq{animation:none!important}.card:hover{transform:none}}
+</style>
+<link rel="stylesheet" href="motion.css">
+</head>
+<body>
+<div style="font-family: 'Be Vietnam Pro', system-ui, sans-serif; color: #F5F5F4; background: #0B0B0D; width: 100%; min-height: 100vh; padding-bottom: 96px">
+
+<nav style="position: sticky; top: 0; z-index: 10; background: rgba(11,11,13,0.85); backdrop-filter: blur(10px); border-bottom: 1px solid #1E1E22">
+  <div style="max-width: 1280px; margin: 0 auto; padding: 16px 32px; display: flex; flex-wrap: wrap; gap: 16px; justify-content: space-between; align-items: center">
+    <a href="index.html" style="text-decoration: none; color: #D4D4D8; font-size: 15px; font-weight: 600">← Về trang chính</a>
+    <span style="display: flex; align-items: center; gap: 20px"><a href="vinamilk-en.html" aria-label="View in English" style="text-decoration: none; color: #D4D4D8; font-size: 13px; font-weight: 700; border: 1px solid #3F3F46; padding: 7px 12px; border-radius: 999px">EN</a><span class="d" style="font-size: 22px">PHÚC<span style="color: #E5252A">.</span></span></span>
+  </div>
+</nav>
+
+<header style="max-width: 1280px; margin: 0 auto; padding: 88px 32px 0; display: flex; flex-direction: column; gap: 28px">
+  <span class="lab">Case study 03 · Quản trị kho hàng &amp; tồn kho · 04/2026 · Điểm 8.0/10</span>
+  <h1 class="d" style="margin: 0; font-size: clamp(52px, 7vw, 104px); line-height: 1.05">Giải phóng vốn<br><span style="color: #E5252A">nằm trong kho Vinamilk.</span></h1>
+  <p class="p" style="font-size: 19px; max-width: 780px">Năm 2023, số ngày tồn kho bình quân (DIO) của Vinamilk lên 59,4 ngày — gần gấp đôi mức 30 ngày năm 2020. Với giá vốn khoảng 101 tỷ đồng mỗi ngày, mỗi ngày DIO thừa là hơn 100 tỷ vốn lưu động bị “đóng băng”. Đề tài phân loại lại tồn kho và chọn mô hình kiểm soát riêng cho từng nhóm hàng.</p>
+  <p class="src">Phân tích dựa trên báo cáo tài chính công khai 2020–2024; thông số mô hình là ước tính của nhóm.</p>
+  <div style="display: flex; flex-wrap: wrap; gap: 16px; padding-top: 8px">
+    <div class="box" style="flex: 1 1 220px; padding: 24px"><span class="d" style="font-size: 44px">59,4 → 39</span><p class="src" style="color: #A1A1AA; padding-top: 6px">Mục tiêu DIO (ngày), kịch bản cơ sở</p></div>
+    <div class="box" style="flex: 1 1 220px; padding: 24px"><span class="d" style="font-size: 44px">≈ 2.020 tỷ</span><p class="src" style="color: #A1A1AA; padding-top: 6px">Vốn lưu động được giải phóng</p></div>
+    <div class="box" style="flex: 1 1 220px; padding: 24px"><span class="d" style="font-size: 44px">3 mô hình</span><p class="src" style="color: #A1A1AA; padding-top: 6px">EOQ · Q-system · Newsvendor</p></div>
+    <div class="box" style="flex: 1 1 220px; padding: 24px; background: #E5252A; border-color: #E5252A"><span class="d" style="font-size: 44px; color: #FFFFFF">300–400 tỷ</span><p class="src" style="color: #FFFFFF; padding-top: 6px">Tiết kiệm ước tính mỗi năm</p></div>
+  </div>
+  <div style="display: flex; flex-wrap: wrap; gap: 8px 28px; font-size: 14px; color: #A1A1AA; border-top: 1px solid #26262B; padding-top: 20px">
+    <span><b style="color: #F5F5F4">Vai trò:</b> Tham gia toàn bộ dự án; trực tiếp phụ trách Chương 6</span>
+    <span><b style="color: #F5F5F4">Công cụ:</b> DIO &amp; vòng quay tồn kho · ABC–VED · EOQ · ROP &amp; safety stock · Q/P-system · Newsvendor · Phân tích nhạy cảm</span>
+  </div>
+</header>
+
+<section style="max-width: 1280px; margin: 0 auto; padding: 56px 32px 0">
+  <div class="box" style="display: flex; flex-direction: column; gap: 26px; border-color: #3F3F46">
+    <h2 class="d" style="margin: 0; font-size: 30px">Tóm tắt nhanh</h2>
+    <div style="display: flex; flex-wrap: wrap; gap: 26px 36px">
+      <div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 8px"><span class="lab">Bối cảnh</span><span style="font-size: 15px; line-height: 1.65; color: #E4E4E7">Số ngày tồn kho (DIO) tăng từ khoảng 30 lên 59,4 ngày năm 2023, khiến khoảng 2.900 tỷ vốn lưu động bị chiếm dụng.</span></div>
+      <div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 8px"><span class="lab">Việc tôi làm</span><span style="font-size: 15px; line-height: 1.65; color: #E4E4E7">Tham gia toàn bộ dự án; trực tiếp phụ trách Chương 6 – xây dựng mô hình EOQ, Q-system, Newsvendor và tính tồn kho an toàn, điểm đặt hàng lại cho từng nhóm hàng.</span></div>
+      <div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 8px"><span class="lab">Kết quả</span><span style="font-size: 15px; line-height: 1.65; color: #E4E4E7">Q-system giảm 119.300 hộp tồn kho an toàn (≈ 4,18 tỷ) cho sữa đặc; kịch bản cơ sở giải phóng ≈ 2.020 tỷ vốn. Điểm 8.0/10.</span></div>
+      <div style="flex: 1 1 260px; min-width: 0; display: flex; flex-direction: column; gap: 8px"><span class="lab">Kỹ năng thể hiện</span><span style="font-size: 15px; line-height: 1.65; color: #E4E4E7">EOQ · ROP · Safety stock · Q/P-system · Newsvendor · Phân tích nhạy cảm</span></div>
+    </div>
+    <div style="display: flex; flex-direction: column; gap: 8px; padding-top: 20px; border-top: 1px solid #33333A"><span class="lab">Nếu làm lại, tôi sẽ</span><span style="font-size: 16px; line-height: 1.65; color: #F5F5F4">Dựng các mô hình thành file Excel có tham số điều chỉnh được (D, S, H, σ, mức phục vụ) để người đọc tự thử kịch bản, thay vì chỉ trình bày kết quả.</span></div>
+  </div>
+</section>
+
+<section class="sec">
+  <div style="display: flex; flex-direction: column; gap: 12px"><span class="lab">01 — Vấn đề</span><h2 class="d" style="margin: 0; font-size: 52px; line-height: 1.1">Tồn kho kéo dài gần gấp đôi</h2></div>
+  <div style="display: flex; flex-wrap: wrap; gap: 24px">
+    <div class="box" style="flex: 999 1 560px; display: flex; flex-direction: column; gap: 14px">
+      <div style="display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px"><h3 style="margin: 0; font-size: 18px">Số ngày tồn kho bình quân — DIO (ngày)</h3><span style="font-size: 13px; color: #A1A1AA"><span style="display: inline-block; width: 18px; border-top: 2px dashed #F5F5F4; vertical-align: middle"></span> Benchmark nội bộ 2020</span></div>
+      <div style="position: relative; display: flex; gap: 28px; height: 240px; border-bottom: 1px solid #33333A; padding: 22px 12px 0">
+        <div aria-hidden="true" style="position: absolute; left: 0; right: 0; bottom: 50.5%; border-top: 2px dashed #F5F5F4; opacity: .6"></div>
+        <div class="col"><span style="font-size: 14px; font-weight: 700">~30</span><div style="width: 100%; height: 50.5%; background: #6B6B75; border-radius: 4px 4px 0 0"></div></div>
+        <div class="col"><span style="font-size: 14px; font-weight: 700">~40</span><div style="width: 100%; height: 67.3%; background: #6B6B75; border-radius: 4px 4px 0 0"></div></div>
+        <div class="col"><span style="font-size: 14px; font-weight: 700">~33</span><div style="width: 100%; height: 55.6%; background: #6B6B75; border-radius: 4px 4px 0 0"></div></div>
+        <div class="col"><span style="font-size: 14px; font-weight: 700; color: #F5F5F4">59,4</span><div style="width: 100%; height: 100%; background: #A1A1AA; border-radius: 4px 4px 0 0"></div></div>
+      </div>
+      <div style="display: flex; gap: 28px; padding: 0 12px; font-size: 13px; color: #A1A1AA; text-align: center"><span style="flex: 1">2020</span><span style="flex: 1">2021</span><span style="flex: 1">2022</span><span style="flex: 1">2023</span></div>
+    </div>
+    <div class="box" style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 14px; justify-content: center">
+      <span class="d" style="font-size: 72px; line-height: 1; color: #A1A1AA">~2.900 tỷ</span>
+      <p class="p" style="font-size: 15px">Vốn lưu động bị chiếm dụng năm 2023 so với mức tối ưu 2020 (29 ngày lệch × ~100 tỷ/ngày) — một chi phí cơ hội lớn khi lãi suất huy động khoảng 5–6%/năm.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div style="display: flex; flex-direction: column; gap: 12px"><span class="lab">02 — Phân loại</span><h2 class="d" style="margin: 0; font-size: 52px; line-height: 1.1">Mỗi nhóm hàng một mô hình</h2></div>
+  <div class="box" style="display: flex; flex-direction: column; gap: 6px">
+    <h3 style="margin: 0 0 10px; font-size: 18px">Phân loại ABC theo tỷ trọng doanh thu và hạn sử dụng</h3>
+    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding: 12px 0; border-bottom: 1px solid #26262B"><b style="width: 28px; color: #FF6B6B">A</b><span style="width: 210px; font-size: 15px; font-weight: 600">Sữa tươi, sữa nước</span><div class="track" style="flex: 1 1 200px; height: 20px"><div style="width: 100%; background: #E5252A"></div></div><span style="width: 70px; font-size: 14px">40–45%</span><span style="width: 110px; font-size: 13px; color: #A1A1AA">HSD 7–15 ngày</span><span style="width: 150px; font-size: 14px; font-weight: 700">Newsvendor</span></div>
+    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding: 12px 0; border-bottom: 1px solid #26262B"><b style="width: 28px; color: #FF6B6B">A</b><span style="width: 210px; font-size: 15px; font-weight: 600">Sữa đặc có đường</span><div class="track" style="flex: 1 1 200px; height: 20px"><div style="width: 35.3%; background: #E5252A"></div></div><span style="width: 70px; font-size: 14px">~15%</span><span style="width: 110px; font-size: 13px; color: #A1A1AA">HSD 12–18 tháng</span><span style="width: 150px; font-size: 14px; font-weight: 700">EOQ + Q-system</span></div>
+    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding: 12px 0; border-bottom: 1px solid #26262B"><b style="width: 28px; color: #D4D4D8">B</b><span style="width: 210px; font-size: 15px; font-weight: 600">Sữa bột (NVL nhập khẩu)</span><div class="track" style="flex: 1 1 200px; height: 20px"><div style="width: 41.2%; background: #8A8A94"></div></div><span style="width: 70px; font-size: 14px">15–20%</span><span style="width: 110px; font-size: 13px; color: #A1A1AA">HSD 18–24 tháng</span><span style="width: 150px; font-size: 14px; font-weight: 700">EOQ</span></div>
+    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding: 12px 0; border-bottom: 1px solid #26262B"><b style="width: 28px; color: #D4D4D8">B</b><span style="width: 210px; font-size: 15px; font-weight: 600">Sữa chua</span><div class="track" style="flex: 1 1 200px; height: 20px"><div style="width: 23.5%; background: #8A8A94"></div></div><span style="width: 70px; font-size: 14px">~10%</span><span style="width: 110px; font-size: 13px; color: #A1A1AA">HSD 30–45 ngày</span><span style="width: 150px; font-size: 14px; font-weight: 700">Newsvendor + P</span></div>
+    <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; padding: 12px 0"><b style="width: 28px; color: #8A8A94">C</b><span style="width: 210px; font-size: 15px; font-weight: 600">Kem, phô mai, nước ép</span><div class="track" style="flex: 1 1 200px; height: 20px"><div style="width: 17.6%; background: #4A4A53"></div></div><span style="width: 70px; font-size: 14px">5–10%</span><span style="width: 110px; font-size: 13px; color: #A1A1AA">Đa dạng</span><span style="width: 150px; font-size: 14px; font-weight: 700">Periodic review</span></div>
+    <p class="p" style="font-size: 15px; padding-top: 10px">Nhóm A không đồng nhất: sữa tươi hạn dùng cực ngắn cần quyết định sản lượng từng ngày, còn sữa đặc lưu kho dài và nhu cầu ổn định. Vì vậy mô hình được chọn theo đặc tính hàng, không chỉ theo giá trị.</p>
+  </div>
+</section>
+
+<section class="sec">
+  <div style="display: flex; flex-direction: column; gap: 12px"><span class="lab">03 — Mô hình</span><h2 class="d" style="margin: 0; font-size: 52px; line-height: 1.1">Từ công thức đến con số</h2></div>
+  <div style="display: flex; flex-wrap: wrap; gap: 24px">
+    <div class="box" style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 10px">
+      <span class="lab">EOQ · Sữa bột nhập khẩu</span>
+      <span class="d" style="font-size: 48px">Q* = 500 tấn</span>
+      <p class="src" style="color: #A1A1AA">Q* = √(2DS/H) = √(2 × 15.000 × 50 / 6)</p>
+      <div style="display: flex; flex-direction: column; padding-top: 6px">
+        <div class="kv"><span style="color: #B4B4BC">Số lần đặt hàng</span><b>30 lần/năm</b></div>
+        <div class="kv"><span style="color: #B4B4BC">Tổng chi phí tồn kho</span><b>≈ 3 tỷ/năm</b></div>
+        <div class="kv"><span style="color: #B4B4BC">Safety stock (95%)</span><b>693 tấn</b></div>
+        <div class="kv"><span style="color: #B4B4BC">Điểm đặt hàng lại</span><b>2.128 tấn</b></div>
+      </div>
+      <p class="p" style="font-size: 15px">Rút lead time từ 35 xuống 25 ngày bằng hợp đồng khung giảm 108 tấn tồn kho, tương đương ~64,8 tỷ vốn.</p>
+    </div>
+    <div class="box" style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 10px">
+      <span class="lab">Q-system · Sữa đặc</span>
+      <span class="d" style="font-size: 48px">−4,18 tỷ</span>
+      <p class="src" style="color: #A1A1AA">Safety stock cần thiết (hộp)</p>
+      <div style="display: flex; flex-direction: column; gap: 6px"><span style="font-size: 13px">Q-system (theo dõi liên tục)</span><div style="display: flex; align-items: center; gap: 10px"><div class="track"><div style="width: 60.3%; background: #E5252A"></div></div><b style="width: 70px; text-align: right; font-size: 14px">181.500</b></div></div>
+      <div style="display: flex; flex-direction: column; gap: 6px"><span style="font-size: 13px">P-system (kiểm tra 7 ngày)</span><div style="display: flex; align-items: center; gap: 10px"><div class="track"><div style="width: 100%; background: #6B6B75"></div></div><b style="width: 70px; text-align: right; font-size: 14px">300.800</b></div></div>
+      <div class="kv" style="margin-top: 6px"><span style="color: #B4B4BC">Điểm đặt hàng lại</span><b>2.374.000 hộp</b></div>
+      <div class="kv"><span style="color: #B4B4BC">Lô sản xuất tối ưu</span><b>1.238.000 hộp</b></div>
+      <p class="p" style="font-size: 15px">Q-system giảm 119.300 hộp tồn kho an toàn nhờ WMS cập nhật thời gian thực.</p>
+    </div>
+    <div class="box" style="flex: 1 1 340px; display: flex; flex-direction: column; gap: 10px">
+      <span class="lab">Newsvendor · Sữa tươi</span>
+      <span class="d" style="font-size: 48px">CR = 0,545</span>
+      <p class="src" style="color: #A1A1AA">Lãi mỗi lít 9.600đ so với chi phí hủy 8.000đ</p>
+      <div style="display: flex; flex-direction: column; padding-top: 6px">
+        <div class="kv"><span style="color: #B4B4BC">Nhu cầu ổn định (σ 10.000 lít)</span><b>+1,1%</b></div>
+        <div class="kv"><span style="color: #B4B4BC">Gần lễ, tết (σ 20.000 lít)</span><b>+2,2%</b></div>
+        <div class="kv"><span style="color: #B4B4BC">Giảm hủy hàng kỳ vọng</span><b>25–30%</b></div>
+      </div>
+      <p class="p" style="font-size: 15px">CR &gt; 0,5 nên sản xuất dư nhẹ để bảo vệ thị phần; cách thoát đánh đổi hủy hàng – hết hàng là cải thiện dự báo để giảm σ.</p>
+    </div>
+  </div>
+</section>
+
+<section class="sec">
+  <div style="display: flex; flex-direction: column; gap: 12px"><span class="lab">04 — Tác động</span><h2 class="d" style="margin: 0; font-size: 52px; line-height: 1.1">Mỗi ngày DIO giảm ≈ 101 tỷ</h2></div>
+  <div style="display: flex; flex-wrap: wrap; gap: 24px">
+    <div class="box" style="flex: 1 1 480px; display: flex; flex-direction: column; gap: 16px">
+      <h3 style="margin: 0; font-size: 18px">DIO theo nhóm hàng: hiện tại → đề xuất (ngày)</h3>
+      <div style="display: flex; flex-wrap: wrap; gap: 8px 20px; font-size: 13px; color: #A1A1AA"><span><span style="display: inline-block; width: 10px; height: 10px; background: #6B6B75; border-radius: 2px"></span> Hiện tại</span><span><span style="display: inline-block; width: 10px; height: 10px; background: #E5252A; border-radius: 2px"></span> Đề xuất</span></div>
+      <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px"><span style="width: 150px; font-size: 14px">NVL sữa bột</span><div style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 5px"><div class="track" style="height: 14px"><div style="width: 100%; background: #6B6B75"></div></div><div class="track" style="height: 14px"><div style="width: 65.4%; background: #E5252A"></div></div></div><b style="width: 90px; font-size: 14px">65 → 40–45</b></div>
+      <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px"><span style="width: 150px; font-size: 14px">Sữa đặc</span><div style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 5px"><div class="track" style="height: 14px"><div style="width: 69.2%; background: #6B6B75"></div></div><div class="track" style="height: 14px"><div style="width: 50%; background: #E5252A"></div></div></div><b style="width: 90px; font-size: 14px">45 → 30–35</b></div>
+      <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px"><span style="width: 150px; font-size: 14px">Sữa tươi</span><div style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 5px"><div class="track" style="height: 14px"><div style="width: 23.1%; background: #6B6B75"></div></div><div class="track" style="height: 14px"><div style="width: 15.4%; background: #E5252A"></div></div></div><b style="width: 90px; font-size: 14px">15 → 10</b></div>
+      <div style="display: flex; flex-wrap: wrap; align-items: center; gap: 8px 16px; border-top: 1px solid #26262B; padding-top: 14px"><span style="width: 150px; font-size: 14px; font-weight: 700; color: #FF6B6B">Toàn hệ thống</span><div style="flex: 1 1 200px; display: flex; flex-direction: column; gap: 5px"><div class="track" style="height: 14px"><div style="width: 90.8%; background: #6B6B75"></div></div><div class="track" style="height: 14px"><div style="width: 57.7%; background: #E5252A"></div></div></div><b style="width: 90px; font-size: 14px">59 → 35–40</b></div>
+    </div>
+    <div class="box" style="flex: 1 1 480px; display: flex; flex-direction: column; gap: 16px">
+      <h3 style="margin: 0; font-size: 18px">Vốn lưu động giải phóng theo kịch bản (tỷ đồng)</h3>
+      <div style="display: flex; flex-direction: column; gap: 6px"><span style="font-size: 14px">Thận trọng · DIO 45 ngày · lãi tài chính ~70,7 tỷ/năm</span><div style="display: flex; align-items: center; gap: 14px"><div class="track"><div style="width: 58.3%; background: #8A8A94"></div></div><b style="width: 60px; text-align: right">1.414</b></div></div>
+      <div style="display: flex; flex-direction: column; gap: 6px"><span style="font-size: 14px; font-weight: 700">Cơ sở · DIO 39 ngày · ~101 tỷ/năm</span><div style="display: flex; align-items: center; gap: 14px"><div class="track"><div style="width: 83.3%; background: #E5252A"></div></div><b style="width: 60px; text-align: right">2.020</b></div></div>
+      <div style="display: flex; flex-direction: column; gap: 6px"><span style="font-size: 14px">Tích cực · DIO 35 ngày · ~121,2 tỷ/năm</span><div style="display: flex; align-items: center; gap: 14px"><div class="track"><div style="width: 100%; background: #FF8A8A"></div></div><b style="width: 60px; text-align: right">2.424</b></div></div>
+      <p class="p" style="font-size: 15px">Điều kiện triển khai: WMS cập nhật tồn kho thời gian thực với độ chính xác ≥ 98%, nâng cấp dự báo nhu cầu sữa tươi (ARIMA hoặc học máy), và hiệu chỉnh S, H, σ ít nhất mỗi quý.</p>
+    </div>
+  </div>
+  <div style="display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 16px; border-top: 1px solid #26262B; padding-top: 28px">
+    <a href="index.html" style="text-decoration: none; font-weight: 600; color: #D4D4D8">← Tất cả dự án</a>
+    <a href="laneige.html" style="background: #E5252A; color: #FFFFFF; text-decoration: none; font-weight: 700; padding: 14px 24px; border-radius: 999px">Dự án tiếp theo: Laneige →</a>
+  </div>
+</section>
+
+</div>
+
+<script src="motion.js"></script>
+</body>
+</html>

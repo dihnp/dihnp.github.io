@@ -1,0 +1,768 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Portfolio – Trần Đình Phúc</title>
+<meta name="description" content="Portfolio của Trần Đình Phúc – sinh viên Logistics & Quản lý chuỗi cung ứng, UTH.">
+<link rel="canonical" href="https://dihnp.github.io/">
+<link rel="icon" type="image/png" href="favicon.png">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://dihnp.github.io/">
+<meta property="og:title" content="Portfolio – Trần Đình Phúc">
+<meta property="og:description" content="Portfolio của Trần Đình Phúc – sinh viên Logistics & Quản lý chuỗi cung ứng, UTH.">
+<meta property="og:image" content="https://dihnp.github.io/og.jpg">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Be+Vietnam+Pro:wght@400;500;600;700&family=Dancing+Script:wght@600&family=JetBrains+Mono:wght@500&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{
+  --bg:#07070A; --ink:#F5F5F4; --ink2:#D4D4D8; --mute:#A1A1AA; --dim:#6B6B75;
+  --line:rgba(255,255,255,.09); --line2:rgba(255,255,255,.16);
+  --glass:rgba(12,12,16,.56); --glass2:rgba(18,18,23,.72);
+  --red:#E5252A; --red2:#FF6B6B; --cyan:rgb(80,220,255); --cyan2:rgb(160,236,255);
+  --accent:var(--red); --accent2:var(--red2);
+  --light:255,255,255;           /* set live by the 3D scene */
+  --d:'Anton',Impact,sans-serif; --b:'Be Vietnam Pro',system-ui,sans-serif; --m:'JetBrains Mono',ui-monospace,monospace;
+  --pad:clamp(16px,4vw,48px); --max:1280px;
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;background:var(--bg)}
+body{margin:0;background:var(--bg);color:var(--ink);font-family:var(--b);-webkit-font-smoothing:antialiased;overflow-x:hidden}
+a{color:inherit}
+img{max-width:100%}
+::selection{background:var(--accent);color:#fff}
+section[data-light="cyan"]{--accent:var(--cyan);--accent2:var(--cyan2)}
+
+/* ---------- stage layers ---------- */
+.aura{position:fixed;inset:0;z-index:0;pointer-events:none;
+  background:
+    radial-gradient(60vmax 50vmax at 78% 18%, rgba(var(--light),.13), transparent 60%),
+    radial-gradient(50vmax 45vmax at 12% 85%, rgba(var(--light),.08), transparent 60%),
+    var(--bg)}
+.grain{position:fixed;inset:0;z-index:0;pointer-events:none;opacity:.5;
+  background-image:linear-gradient(rgba(255,255,255,.025) 1px,transparent 1px),linear-gradient(90deg,rgba(255,255,255,.025) 1px,transparent 1px);
+  background-size:72px 72px;mask-image:radial-gradient(ellipse at center,#000 30%,transparent 80%)}
+#gl{position:fixed;inset:0;width:100%;height:100%;z-index:1;pointer-events:none;display:block}
+main,nav,.rail,.hud{position:relative;z-index:2}
+
+/* ---------- type ---------- */
+.d{font-family:var(--d);text-transform:uppercase;font-weight:400;letter-spacing:.01em}
+.lab{font-family:var(--m);font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--accent2);display:inline-flex;align-items:center;gap:10px}
+.lab::before{content:"";width:8px;height:8px;border-radius:50%;background:var(--accent);box-shadow:0 0 14px var(--accent)}
+h2.d{margin:0;font-size:clamp(46px,6.4vw,96px);line-height:1.22}
+h2.d em{font-style:normal;color:var(--accent)}
+.lead{margin:0;font-size:16px;line-height:1.75;color:var(--mute);max-width:420px}
+.chip{display:inline-block;padding:6px 12px;border:1px solid var(--line2);border-radius:999px;font-size:13px;color:var(--ink2);background:rgba(255,255,255,.02)}
+.wrap{max-width:var(--max);margin:0 auto;padding:0 var(--pad)}
+.sec{padding:clamp(88px,12vw,150px) 0;position:relative;overflow-x:clip}
+html,body{overflow-x:clip}
+.sec-head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:flex-end;gap:24px;margin-bottom:56px}
+.sec-head > div{display:flex;flex-direction:column;gap:16px}
+
+/* ---------- glass ---------- */
+.glass{background:var(--glass);border:1px solid var(--line);border-radius:20px;
+  -webkit-backdrop-filter:blur(18px) saturate(140%);backdrop-filter:blur(18px) saturate(140%)}
+
+/* ---------- nav ---------- */
+nav{position:fixed;top:14px;left:0;right:0;z-index:20;padding:0 var(--pad)}
+.nav-in{max-width:var(--max);margin:0 auto;display:flex;align-items:center;justify-content:space-between;gap:16px;
+  padding:10px 10px 10px 22px;border-radius:999px;background:rgba(10,10,13,.6);border:1px solid var(--line);
+  -webkit-backdrop-filter:blur(16px);backdrop-filter:blur(16px)}
+.logo{font-family:var(--d);font-size:24px;text-decoration:none;letter-spacing:.02em}
+.logo span{color:rgb(var(--light));transition:color .4s}
+.nav-links{display:flex;gap:26px;font-size:14px}
+.nav-links a{text-decoration:none;color:var(--ink2);transition:color .2s}
+.nav-links a:hover{color:#fff}
+.nav-r{display:flex;align-items:center;gap:8px}
+.pill{text-decoration:none;font-weight:600;font-size:14px;padding:9px 16px;border-radius:999px;border:1px solid var(--line2);transition:border-color .2s,background .2s}
+.pill:hover{border-color:#fff;background:rgba(255,255,255,.06)}
+.lang{display:flex;border:1px solid var(--line2);border-radius:999px;padding:3px;font-size:12px;font-weight:700}
+.lang span,.lang a{padding:6px 10px;border-radius:999px;text-decoration:none}
+.lang span{background:var(--ink);color:var(--bg)}
+.lang a{color:var(--ink2)}
+@media (max-width:900px){.nav-links{display:none}}
+@media (max-width:480px){.pill.li{display:none}}
+
+/* ---------- section rail + light HUD ---------- */
+.rail{position:fixed;right:22px;top:50%;transform:translateY(-50%);z-index:15;display:flex;flex-direction:column;gap:14px}
+.rail a{display:flex;align-items:center;justify-content:flex-end;gap:10px;text-decoration:none;font-family:var(--m);font-size:11px;color:var(--dim)}
+.rail a i{display:block;width:8px;height:8px;border-radius:50%;border:1px solid var(--dim);transition:all .3s}
+.rail a b{font-weight:500;opacity:0;transform:translateX(6px);transition:all .25s}
+.rail a:hover b,.rail a.on b{opacity:1;transform:none}
+.rail a.on{color:var(--ink)}
+.rail a.on i{background:rgb(var(--light));border-color:rgb(var(--light));box-shadow:0 0 12px rgb(var(--light));transform:scale(1.3)}
+.hud{position:fixed;left:var(--pad);bottom:22px;z-index:15;font-family:var(--m);font-size:11px;letter-spacing:.12em;color:var(--dim);display:flex;align-items:center;gap:10px;text-transform:uppercase}
+.hud i{width:22px;height:2px;background:rgb(var(--light));box-shadow:0 0 10px rgb(var(--light))}
+.hud b{color:var(--ink2);font-weight:500}
+@media (max-width:900px){.rail,.hud{display:none}}
+
+/* ---------- hero ---------- */
+.hero{min-height:100vh;min-height:100svh;padding-top:120px;display:flex;flex-direction:column;justify-content:flex-end;overflow:hidden}
+/* above the 3D canvas (z 1) so the chain passes behind the red word; main (z 2, later in DOM) stays on top */
+.giant{position:absolute;z-index:2;left:0;right:0;top:96px;text-align:center;font-family:var(--d);font-size:clamp(64px,20.5vw,330px);line-height:.9;
+  color:var(--red);text-shadow:0 0 80px rgba(229,37,42,.35);white-space:nowrap;pointer-events:none;user-select:none}
+.hero-grid{position:relative;display:grid;grid-template-columns:1.1fr 1fr .62fr;align-items:end;gap:24px}
+.hero-txt{display:flex;flex-direction:column;gap:18px;padding-bottom:80px}
+/* dark veil behind free-standing text so the chain passing behind never hurts legibility */
+.hero-txt,.sec-head > div:first-child,.ach-l,.ct-l{position:relative;isolation:isolate}
+.ach-l{position:sticky}
+.hero-txt::before,.sec-head > div:first-child::before,.ach-l::before,.ct-l::before{content:"";position:absolute;inset:-60px -90px -30px -120px;z-index:-1;pointer-events:none;
+  background:radial-gradient(closest-side,rgba(7,7,10,.84),rgba(7,7,10,.55) 55%,transparent)}
+h2.d{text-shadow:0 4px 30px rgba(0,0,0,.65)}
+.hero-txt::before{top:42%}  /* keep the red PORTFOLIO vivid; only the paragraph + buttons need the veil */
+.hello{font-family:'Dancing Script',cursive;font-size:38px}
+.hero h1{margin:0;font-size:clamp(54px,6.6vw,100px);line-height:1.22;text-shadow:0 4px 30px rgba(0,0,0,.6)}
+.hero h1 span{color:var(--red)}
+.hero p{margin:0;font-size:17px;line-height:1.7;color:#C4C4CC;max-width:430px;text-shadow:0 2px 16px rgba(0,0,0,.8)}
+.btns{display:flex;flex-wrap:wrap;gap:12px;padding-top:6px}
+.btn{text-decoration:none;font-weight:700;font-size:15px;padding:15px 26px;border-radius:999px;transition:transform .2s,box-shadow .2s,background .2s}
+.btn.pri{background:var(--red);color:#fff;box-shadow:0 10px 40px -10px var(--red)}
+.btn.pri:hover{transform:translateY(-2px);box-shadow:0 16px 50px -10px var(--red)}
+.btn.sec{border:1px solid var(--line2);background:rgba(10,10,13,.5);-webkit-backdrop-filter:blur(10px);backdrop-filter:blur(10px)}
+.btn.sec:hover{border-color:#fff}
+.portrait{display:flex;justify-content:center;align-self:end}
+.portrait img{display:block;width:100%;max-width:470px;height:auto;
+  -webkit-mask-image:linear-gradient(to bottom,#000 80%,transparent 100%);mask-image:linear-gradient(to bottom,#000 80%,transparent 100%)}
+.stats{display:flex;flex-direction:column;gap:14px;padding-bottom:80px}
+.stat{padding:16px 18px;border-radius:16px;display:flex;flex-direction:column;gap:2px}
+.stat .d{font-size:46px;line-height:1.05}
+.stat .d span{color:var(--red)}
+.stat small{font-size:13px;color:var(--mute)}
+@media (max-width:1024px){
+  .hero-grid{grid-template-columns:1fr 1fr}
+  .stats{grid-column:1/-1;flex-direction:row;flex-wrap:wrap;padding-bottom:40px}
+  .stat{flex:1 1 150px}
+  .hero-txt{padding-bottom:40px}
+}
+@media (max-width:720px){
+  .hero{padding-top:110px}
+  .hero-grid{grid-template-columns:1fr}
+  .portrait{order:-1}
+  .portrait img{max-width:300px}
+  .hero-txt{padding-bottom:12px}
+  .giant{top:84px}
+}
+
+/* ---------- marquee ---------- */
+.mq-wrap{overflow:hidden;border-block:1px solid var(--line);padding:22px 0;background:rgba(10,10,13,.55);-webkit-backdrop-filter:blur(8px);backdrop-filter:blur(8px)}
+.mq{display:flex;gap:64px;width:max-content;animation:mq 30s linear infinite;font-size:30px;color:#77777F}
+.mq b{font-weight:400;color:var(--red)}
+@keyframes mq{to{transform:translateX(-50%)}}
+
+/* ---------- projects ---------- */
+.group{display:flex;flex-wrap:wrap;align-items:baseline;gap:6px 16px;border-top:1px solid var(--line);padding-top:18px;margin:0 0 24px}
+.group .d{font-size:30px}
+.group small{font-size:15px;color:var(--mute)}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,330px),1fr));gap:22px;margin-bottom:64px}
+.card{padding:30px;display:flex;flex-direction:column;gap:18px;transition:transform .35s cubic-bezier(.2,.7,.2,1),border-color .3s,background .3s}
+.card:hover{transform:translateY(-6px);border-color:color-mix(in srgb,var(--accent) 70%,transparent);background:var(--glass2)}
+.card-top{display:flex;justify-content:space-between;align-items:center;gap:12px}
+.card-top > span{display:flex;align-items:baseline;gap:12px}
+.num{font-family:var(--d);font-size:34px;color:var(--accent)}
+.meta{font-size:13px;color:var(--mute)}
+.score{font-size:13px;font-weight:700;border:1px solid var(--line2);padding:5px 11px;border-radius:999px;white-space:nowrap}
+.card h3{margin:0;font-size:22px;line-height:1.35;font-weight:700}
+.card p{margin:0;font-size:15px;line-height:1.7;color:var(--mute)}
+.metric{display:flex;align-items:baseline;flex-wrap:wrap;gap:8px 18px;padding:16px 0;border-block:1px solid var(--line)}
+.metric .d{font-size:clamp(46px,5vw,58px);line-height:1.05}
+.metric span:last-child{flex:1 1 190px;font-size:14.5px;line-height:1.55;color:var(--ink2)}
+.role{margin:0;font-size:14px;line-height:1.6;color:var(--ink2)!important}
+.role b{color:var(--accent2)}
+.chips{display:flex;flex-wrap:wrap;gap:8px}
+.more{align-self:flex-start;margin-top:auto;text-decoration:none;font-weight:700;font-size:15px;padding-bottom:4px;border-bottom:2px solid var(--accent);transition:gap .2s,color .2s}
+.more:hover{color:var(--accent2)}
+
+/* ---------- achievements ---------- */
+.ach{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.4fr);gap:56px;align-items:start}
+.ach-l{display:flex;flex-direction:column;gap:26px;position:sticky;top:110px}
+.big{display:flex;align-items:center;gap:20px}
+.big .d{font-size:clamp(96px,11vw,150px);line-height:.95;color:#fff;text-shadow:0 0 60px rgba(255,255,255,.18)}
+.big span:last-child{font-size:16px;line-height:1.6;color:var(--ink2)}
+.list{padding:8px 28px}
+.row{display:grid;grid-template-columns:1fr auto auto;align-items:center;gap:8px 24px;padding:22px 0;border-bottom:1px solid var(--line)}
+.row:last-child{border-bottom:0}
+.row > div{display:flex;flex-direction:column;gap:4px}
+.row b{font-size:17px}
+.row small{font-size:14px;color:var(--mute)}
+.row .sc{font-weight:700;font-size:15px;min-width:40px}
+.row .dt{font-family:var(--d);font-size:28px;color:var(--accent2);min-width:110px;text-align:right}
+.bar{height:3px;border-radius:3px;background:var(--line);grid-column:1/-1;overflow:hidden}
+.bar i{display:block;height:100%;background:#fff;transform-origin:left;transform:scaleX(0);transition:transform 1.2s cubic-bezier(.2,.7,.2,1)}
+.in .bar i{transform:scaleX(var(--v))}
+@media (max-width:900px){.ach{grid-template-columns:1fr}.ach-l{position:static}}
+@media (max-width:520px){.row{grid-template-columns:1fr auto}.row .dt{grid-column:1/-1;text-align:left;font-size:22px}.list{padding:4px 20px}}
+
+/* ---------- skills ---------- */
+.sk-card{padding:30px;display:flex;flex-direction:column;gap:14px}
+.sk-card header{display:flex;justify-content:space-between;align-items:baseline}
+.sk-card h3{margin:0;font-size:34px}
+.sk-card ul{list-style:none;margin:0;padding:0}
+.sk-card li{font-size:15px;line-height:1.5;padding:12px 0;border-bottom:1px solid var(--line);display:flex;gap:12px}
+.sk-card li::before{content:"";flex:none;width:6px;height:6px;margin-top:8px;border-radius:50%;background:var(--accent)}
+.sk-card footer{font-size:13px;color:var(--mute);margin-top:auto;padding-top:6px}
+.sub{padding:26px 30px;display:flex;flex-direction:column;gap:14px}
+.sub h3{margin:0}
+.kv{display:flex;justify-content:space-between;gap:12px;padding:8px 0;border-bottom:1px solid var(--line);font-size:15px}
+.kv:last-child{border-bottom:0}
+.kv span{font-size:14px;color:var(--mute);text-align:right}
+.kv span.hi{color:var(--accent2);font-weight:700}
+.note{font-size:14px;line-height:1.6;color:#B4B4BC;margin:0}
+.edu{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:12px 28px}
+.edu > div{display:flex;flex-direction:column;gap:6px}
+.edu b{font-size:17px}
+.edu small{font-size:14px;color:var(--mute)}
+.gpa{font-size:15px;color:var(--ink2)}
+.gpa .d{font-size:34px;color:var(--ink)}
+
+/* ---------- contact ---------- */
+.ct{display:grid;grid-template-columns:1.1fr 1fr .85fr;gap:40px;align-items:stretch}
+.ct-l{display:flex;flex-direction:column;gap:22px}
+.links{padding:8px 26px;display:flex;flex-direction:column}
+.lnk{display:flex;align-items:center;gap:18px;padding:18px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.lnk:last-child{border-bottom:0}
+.lnk svg{flex:none;stroke:var(--accent)}
+.lnk > span{display:flex;flex-direction:column;gap:2px;flex:1;min-width:0}
+.lnk small{font-family:var(--m);font-size:11px;color:var(--mute);letter-spacing:.12em;text-transform:uppercase}
+.lnk b{font-size:16px;font-weight:600;overflow-wrap:anywhere}
+a.lnk:hover b{color:var(--accent2)}
+.cta{border-radius:22px;padding:32px;display:flex;flex-direction:column;justify-content:space-between;gap:32px;
+  background:linear-gradient(150deg,var(--accent2),var(--accent) 45%,color-mix(in srgb,var(--accent) 72%,#000));color:#05070A;box-shadow:0 30px 80px -30px var(--accent)}
+.cta .d{font-size:clamp(42px,4.4vw,56px);line-height:1.22}
+.cta a{align-self:flex-start;background:#07070A;color:#fff;text-decoration:none;font-weight:700;font-size:15px;padding:15px 24px;border-radius:999px;transition:transform .2s}
+.cta a:hover{transform:translateY(-2px)}
+footer.foot{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px;border-top:1px solid var(--line);margin-top:80px;padding:24px 0 40px;font-size:13px;color:#8A8A94}
+footer.foot span:last-child{font-family:var(--m);font-size:11px;letter-spacing:.1em;text-transform:uppercase}
+@media (max-width:1024px){.ct{grid-template-columns:1fr 1fr}.ct-l{grid-column:1/-1}}
+@media (max-width:640px){.ct{grid-template-columns:1fr}}
+
+/* ---------- reveal ---------- */
+.js [data-r]{opacity:0;transform:translateY(36px);transition:opacity .9s cubic-bezier(.2,.7,.2,1),transform .9s cubic-bezier(.2,.7,.2,1);transition-delay:var(--dl,0s)}
+.js [data-r].in{opacity:1;transform:none}
+@media (prefers-reduced-motion:reduce){
+  html{scroll-behavior:auto}
+  .js [data-r]{opacity:1;transform:none;transition:none}
+  .mq{animation:none}
+  .card:hover{transform:none}
+}
+</style>
+</head>
+<body>
+<div class="aura" aria-hidden="true"></div>
+<div class="grain" aria-hidden="true"></div>
+<div class="giant" aria-hidden="true">PORTFOLIO</div>
+<canvas id="gl" aria-hidden="true"></canvas>
+
+<nav>
+  <div class="nav-in">
+    <a href="#top" class="logo">PHÚC<span>.</span></a>
+    <div class="nav-links">
+      <a href="#du-an">Dự án</a>
+      <a href="#thanh-tich">Thành tích</a>
+      <a href="#ky-nang">Kỹ năng</a>
+      <a href="#lien-he">Liên hệ</a>
+    </div>
+    <div class="nav-r">
+      <a class="pill" href="cv.pdf">CV ↗</a>
+      <a class="pill li" href="https://www.linkedin.com/in/ph%C3%BAc-tr%E1%BA%A7n-186069340">LinkedIn ↗</a>
+      <span class="lang"><span>VI</span><a href="en.html" aria-label="Switch to English">EN</a></span>
+    </div>
+  </div>
+</nav>
+
+<div class="rail" aria-label="Điều hướng mục">
+  <a href="#top"><b>Mở đầu</b><i></i></a>
+  <a href="#du-an"><b>01 Dự án</b><i></i></a>
+  <a href="#thanh-tich"><b>02 Thành tích</b><i></i></a>
+  <a href="#ky-nang"><b>03 Chuyên môn</b><i></i></a>
+  <a href="#lien-he"><b>04 Liên hệ</b><i></i></a>
+</div>
+<div class="hud" aria-hidden="true"><i></i>Ánh sáng <b id="hudName">Trắng</b></div>
+
+<main>
+
+<!-- ============ HERO · white light ============ -->
+<section id="top" class="hero sec" data-light="white" data-name="Trắng" style="padding-bottom:0">
+  <div class="wrap hero-grid">
+    <div class="hero-txt" data-r>
+      <span class="hello">Xin chào, tôi là</span>
+      <h1 class="d">Trần Đình<br>Phúc<span>.</span></h1>
+      <span class="lab">Logistics &amp; Supply Chain Management</span>
+      <p>Sinh viên năm cuối tại UTH. Tôi biến số liệu thành quyết định — từ giảm chi phí thu mua, hoạch định vận hành đến tối ưu tồn kho.</p>
+      <div class="btns">
+        <a class="btn pri" href="#du-an">Xem dự án →</a>
+        <a class="btn sec" href="mailto:dinhphuc220403@gmail.com">Liên hệ</a>
+      </div>
+    </div>
+    <div class="portrait" data-r style="--dl:.15s">
+      <img src="img/portrait.webp" alt="Chân dung Trần Đình Phúc" width="760" height="913">
+    </div>
+    <div class="stats" data-r style="--dl:.3s">
+      <div class="stat glass"><span class="d">3.72</span><small>GPA / 4.0</small></div>
+      <div class="stat glass"><span class="d">06<span>.</span></span><small>Dự án học phần</small></div>
+      <div class="stat glass"><span class="d">8.65</span><small>Điểm TB dự án / 10</small></div>
+    </div>
+  </div>
+</section>
+
+<div class="mq-wrap" aria-hidden="true">
+  <div class="mq d">
+    <span>Coteccons</span><b>✦</b><span>EduDesk</span><b>✦</b><span>Vinamilk</span><b>✦</b><span>Laneige</span><b>✦</b><span>Transimex</span><b>✦</b><span>Green Supply Chain</span><b>✦</b>
+    <span>Coteccons</span><b>✦</b><span>EduDesk</span><b>✦</b><span>Vinamilk</span><b>✦</b><span>Laneige</span><b>✦</b><span>Transimex</span><b>✦</b><span>Green Supply Chain</span><b>✦</b>
+  </div>
+</div>
+
+<!-- ============ PROJECTS · red light ============ -->
+<section id="du-an" class="sec" data-light="red" data-name="Đỏ">
+  <div class="wrap">
+    <div class="sec-head" data-r>
+      <div>
+        <span class="lab">01 — Dự án tiêu biểu</span>
+        <h2 class="d">Dự án.<br><em>Những con số biết nói.</em></h2>
+      </div>
+      <p class="lead">Sáu dự án nhóm, mỗi dự án là một doanh nghiệp thật làm tình huống. Mục “Vai trò” tóm tắt những việc tôi đảm nhận.</p>
+    </div>
+
+    <div class="group" data-r><span class="d">Dự án chính</span><small>Thu mua · Vận hành · Tồn kho</small></div>
+    <div class="grid">
+      <article class="card glass" data-r>
+        <div class="card-top"><span><span class="num">01</span><span class="meta">Quản trị thu mua · 09/2026</span></span><span class="score">9.0/10</span></div>
+        <h3>Chiến lược giảm chi phí mua hàng – Dự án Coteccons</h3>
+        <p>Phân tích cơ cấu chi phí mua vật tư của một dự án xây dựng công nghiệp, xác định yếu tố chi phối và đề xuất chiến lược tìm nguồn cho từng nhóm vật tư.</p>
+        <div class="metric"><span class="d">−11%</span><span>chi phí vật tư mục tiêu, tương đương ≈ 3,3 tỷ đồng trên ngân sách 30 tỷ</span></div>
+        <p class="role"><b>Vai trò:</b> Tham gia toàn bộ dự án; trực tiếp phụ trách Chương 2 – phân tích thực trạng mua hàng (AS-IS, chi tiêu, ABC)</p>
+        <div class="chips"><span class="chip">Spend analysis</span><span class="chip">Phân tích ABC</span><span class="chip">SWOT</span><span class="chip">Ma trận Kraljic</span><span class="chip">TCO</span></div>
+        <a class="more" href="coteccons.html">Xem chi tiết dự án →</a>
+      </article>
+
+      <article class="card glass" data-r style="--dl:.08s">
+        <div class="card-top"><span><span class="num">02</span><span class="meta">Quản trị vận hành &amp; sản xuất · 08/2026</span></span><span class="score">8.9/10</span></div>
+        <h3>Kế hoạch vận hành &amp; sản xuất 2027 – EduDesk Việt Nam</h3>
+        <p>Lập kế hoạch vận hành năm cho doanh nghiệp nội thất giáo dục: đánh giá công suất hiện tại, hoạch định sản lượng và đặt mục tiêu hiệu suất cho năm tới.</p>
+        <div class="metric"><span class="d">62→75%</span><span>mục tiêu OEE năm 2027; tỷ lệ sản phẩm lỗi từ 4,2% xuống 1,8%</span></div>
+        <p class="role"><b>Vai trò:</b> Trưởng nhóm; tham gia toàn bộ dự án, trực tiếp phụ trách Chương 1 – phân tích hiện trạng sản xuất, tổng hợp và biên tập đề án</p>
+        <div class="chips"><span class="chip">Hoạch định công suất</span><span class="chip">OEE</span><span class="chip">Sản xuất san bằng</span><span class="chip">Lean Six Sigma</span><span class="chip">ISO 9001</span></div>
+        <a class="more" href="edudesk.html">Xem chi tiết dự án →</a>
+      </article>
+
+      <article class="card glass" data-r style="--dl:.16s">
+        <div class="card-top"><span><span class="num">03</span><span class="meta">Quản trị kho hàng &amp; tồn kho · 04/2026</span></span><span class="score">8.0/10</span></div>
+        <h3>Tối ưu chính sách tồn kho tại Vinamilk</h3>
+        <p>Đánh giá tồn kho của doanh nghiệp FMCG, phân loại hàng tồn và đề xuất mô hình kiểm soát cho từng nhóm — từ sữa bột nhập khẩu đến sữa tươi hạn dùng ngắn.</p>
+        <div class="metric"><span class="d">4,18 tỷ</span><span>vốn lưu động giải phóng ở dòng sữa đặc khi chuyển từ P-system sang Q-system</span></div>
+        <p class="role"><b>Vai trò:</b> Tham gia toàn bộ dự án; trực tiếp phụ trách Chương 6 – xây dựng mô hình tồn kho tối ưu (EOQ, Q-system, Newsvendor)</p>
+        <div class="chips"><span class="chip">ABC–VED</span><span class="chip">EOQ</span><span class="chip">ROP &amp; Safety stock</span><span class="chip">Q-system</span><span class="chip">Newsvendor</span></div>
+        <a class="more" href="vinamilk.html">Xem chi tiết dự án →</a>
+      </article>
+    </div>
+
+    <div class="group" data-r><span class="d">Dự án bổ trợ</span><small>Xuất nhập khẩu · Tài chính · Nghiên cứu</small></div>
+    <div class="grid" style="margin-bottom:0">
+      <article class="card glass" data-r>
+        <div class="card-top"><span><span class="num">04</span><span class="meta">Quản trị xuất nhập khẩu · 06/2026</span></span><span class="score">8.5/10</span></div>
+        <h3>Nhập khẩu mỹ phẩm Laneige từ Hàn Quốc</h3>
+        <p>Mô phỏng toàn bộ quy trình nhập khẩu: yêu cầu pháp lý, soạn và thực hiện hợp đồng, thông quan, giao hàng về kho, dự toán chi phí và quản trị rủi ro.</p>
+        <div class="metric"><span class="d">≈10%</span><span>tổng chi phí nhập khẩu tiết kiệm được nhờ C/O ưu đãi (≈ 3.190 USD)</span></div>
+        <p class="role"><b>Vai trò:</b> Tham gia toàn bộ dự án; trực tiếp phụ trách Chương 6 – dự toán chi phí nhập khẩu</p>
+        <div class="chips"><span class="chip">Hợp đồng ngoại thương</span><span class="chip">Thủ tục hải quan</span><span class="chip">C/O ưu đãi</span><span class="chip">Dự toán chi phí</span><span class="chip">Quản trị rủi ro</span></div>
+        <a class="more" href="laneige.html">Xem chi tiết dự án →</a>
+      </article>
+
+      <article class="card glass" data-r style="--dl:.08s">
+        <div class="card-top"><span><span class="num">05</span><span class="meta">Quản trị tài chính doanh nghiệp · 01/2026</span></span><span class="score">8.5/10</span></div>
+        <h3>Phân tích chỉ số tài chính CTCP Transimex</h3>
+        <p>Đánh giá sức khỏe tài chính của một doanh nghiệp logistics niêm yết qua báo cáo tài chính và các nhóm chỉ số chính, từ đó đề xuất định hướng tài chính.</p>
+        <div class="metric"><span class="d">−13,24%</span><span>lợi nhuận sau thuế năm 2024 so với 2023 (còn 170,17 tỷ đồng)</span></div>
+        <p class="role"><b>Vai trò:</b> Tham gia toàn bộ dự án; trực tiếp phụ trách Chương 2 – tổng quan doanh nghiệp, phân tích bảng cân đối và kết quả kinh doanh</p>
+        <div class="chips"><span class="chip">Phân tích BCTC</span><span class="chip">Khả năng thanh toán</span><span class="chip">Khả năng sinh lời</span><span class="chip">Cơ cấu vốn</span></div>
+        <a class="more" href="transimex.html">Xem chi tiết dự án →</a>
+      </article>
+
+      <article class="card glass" data-r style="--dl:.16s">
+        <div class="card-top"><span><span class="num">06</span><span class="meta">Quản trị chuỗi cung ứng · 11/2025</span></span><span class="score">9.0/10</span></div>
+        <h3>Rào cản chính sách khi xanh hóa chuỗi cung ứng (Poster nghiên cứu)</h3>
+        <p>Tìm hiểu liệu chính sách và thủ tục Nhà nước có cản trở doanh nghiệp Việt Nam xanh hóa chuỗi cung ứng; khảo sát doanh nghiệp và trình bày kết quả bằng poster học thuật.</p>
+        <div class="metric"><span class="d">2 DN</span><span>được khảo sát (bao bì và vận tải – logistics); rào cản tài chính nổi bật nhất</span></div>
+        <p class="role"><b>Vai trò:</b> Tham gia toàn bộ nghiên cứu, từ thiết kế khảo sát đến trình bày poster</p>
+        <div class="chips"><span class="chip">Nghiên cứu hỗn hợp</span><span class="chip">Khảo sát doanh nghiệp</span><span class="chip">Thống kê mô tả</span><span class="chip">GSCM</span></div>
+        <a class="more" href="gscm.html">Xem chi tiết dự án →</a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ACHIEVEMENTS · red light ============ -->
+<section id="thanh-tich" class="sec" data-light="red" data-name="Đỏ">
+  <div class="wrap ach">
+    <div class="ach-l" data-r>
+      <span class="lab">02 — Thành tích</span>
+      <h2 class="d">Kết quả.<br><em>Theo thời gian.</em></h2>
+      <div class="big"><span class="d">9.0</span><span>điểm cao nhất,<br>đạt ở 2 dự án</span></div>
+      <p class="lead">Cả sáu dự án học phần đều đạt từ 8.0 trở lên, trung bình 8.65/10.</p>
+    </div>
+    <div class="list glass" data-r style="--dl:.1s">
+      <div class="row"><div><b>Chiến lược giảm chi phí mua hàng – Coteccons</b><small>Quản trị thu mua</small></div><span class="sc">9.0</span><span class="dt">09/2026</span><div class="bar"><i style="--v:.9"></i></div></div>
+      <div class="row"><div><b>Kế hoạch vận hành 2027 – EduDesk</b><small>Quản trị vận hành &amp; sản xuất</small></div><span class="sc">8.9</span><span class="dt">08/2026</span><div class="bar"><i style="--v:.89"></i></div></div>
+      <div class="row"><div><b>Nhập khẩu mỹ phẩm Laneige</b><small>Quản trị xuất nhập khẩu</small></div><span class="sc">8.5</span><span class="dt">06/2026</span><div class="bar"><i style="--v:.85"></i></div></div>
+      <div class="row"><div><b>Tối ưu chính sách tồn kho – Vinamilk</b><small>Quản trị kho hàng &amp; tồn kho</small></div><span class="sc">8.0</span><span class="dt">04/2026</span><div class="bar"><i style="--v:.8"></i></div></div>
+      <div class="row"><div><b>Phân tích chỉ số tài chính – Transimex</b><small>Quản trị tài chính doanh nghiệp</small></div><span class="sc">8.5</span><span class="dt">01/2026</span><div class="bar"><i style="--v:.85"></i></div></div>
+      <div class="row"><div><b>Poster: Rào cản chính sách xanh hóa chuỗi cung ứng</b><small>Quản trị chuỗi cung ứng</small></div><span class="sc">9.0</span><span class="dt">11/2025</span><div class="bar"><i style="--v:.9"></i></div></div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SKILLS · cyan light ============ -->
+<section id="ky-nang" class="sec" data-light="cyan" data-name="Cyan">
+  <div class="wrap">
+    <div class="sec-head" data-r>
+      <div>
+        <span class="lab">03 — Chuyên môn</span>
+        <h2 class="d">Thu mua. Vận hành.<br><em>Tồn kho.</em></h2>
+      </div>
+      <p class="lead">Ba mảng tôi tập trung, mỗi mảng đều đã áp dụng vào một dự án doanh nghiệp cụ thể.</p>
+    </div>
+    <div class="grid" style="margin-bottom:22px">
+      <div class="sk-card glass" data-r>
+        <header><h3 class="d">Thu mua</h3><span class="num">01</span></header>
+        <ul>
+          <li>Phân tích chi tiêu (spend analysis) và cơ cấu chi phí</li>
+          <li>Phân loại vật tư ABC, ma trận Kraljic</li>
+          <li>Chiến lược tìm nguồn theo từng nhóm vật tư</li>
+          <li>Đánh giá, lựa chọn nhà cung cấp và tổng chi phí sở hữu (TCO)</li>
+        </ul>
+        <footer>Áp dụng: Dự án Coteccons</footer>
+      </div>
+      <div class="sk-card glass" data-r style="--dl:.08s">
+        <header><h3 class="d">Vận hành</h3><span class="num">02</span></header>
+        <ul>
+          <li>Hoạch định công suất: thiết kế, hiệu dụng, thực tế</li>
+          <li>Đo lường và cải thiện hiệu suất thiết bị (OEE)</li>
+          <li>Lập kế hoạch sản lượng, chiến lược sản xuất san bằng</li>
+          <li>Quản lý chất lượng: Lean Six Sigma, TQM, ISO 9001</li>
+        </ul>
+        <footer>Áp dụng: EduDesk Việt Nam</footer>
+      </div>
+      <div class="sk-card glass" data-r style="--dl:.16s">
+        <header><h3 class="d">Tồn kho</h3><span class="num">03</span></header>
+        <ul>
+          <li>Phân loại tồn kho ABC–VED</li>
+          <li>EOQ, điểm đặt hàng lại (ROP), tồn kho an toàn</li>
+          <li>Hệ thống kiểm soát Q-system / P-system</li>
+          <li>Mô hình Newsvendor cho hàng hạn dùng ngắn, chỉ số DIO</li>
+        </ul>
+        <footer>Áp dụng: Vinamilk</footer>
+      </div>
+    </div>
+    <div class="grid" style="margin-bottom:0">
+      <div class="sub glass" data-r>
+        <h3 class="lab">Công cụ</h3>
+        <div class="kv"><b>Excel</b><span class="hi">Khá</span></div>
+        <p class="note">Pivot Table, VLOOKUP/XLOOKUP, IF lồng, biểu đồ, lập bảng tính mô hình (EOQ, TCO, scorecard)</p>
+        <div class="kv"><b>Google Sheets</b><span>Bảng tính, theo dõi công việc nhóm</span></div>
+        <div class="kv"><b>Word · PowerPoint</b><span>Báo cáo, slide thuyết trình</span></div>
+      </div>
+      <div class="sub glass" data-r style="--dl:.08s">
+        <h3 class="lab">Kỹ năng mềm</h3>
+        <div class="chips"><span class="chip">Giao tiếp</span><span class="chip">Làm việc nhóm</span><span class="chip">Giải quyết vấn đề</span><span class="chip">Quản lý thời gian</span><span class="chip">Ngoại ngữ</span></div>
+      </div>
+      <div class="sub glass" data-r style="--dl:.16s">
+        <h3 class="lab">Học vấn</h3>
+        <div class="edu">
+          <div><b>Logistics &amp; Quản lý chuỗi cung ứng</b><small>Trường ĐH Giao thông Vận tải TP.HCM (UTH)</small></div>
+          <span class="gpa">GPA <span class="d">3.72</span> / 4.0</span>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT · cyan light ============ -->
+<section id="lien-he" class="sec" data-light="cyan" data-name="Cyan" style="padding-bottom:0">
+  <div class="wrap">
+    <div class="ct">
+      <div class="ct-l" data-r>
+        <span class="lab">04 — Liên hệ</span>
+        <h2 class="d">Cùng làm việc.<br><em>Cùng tạo giá trị.</em></h2>
+        <p class="lead">Tôi đang tìm vị trí thực tập Supply Chain ở mảng Thu mua, Vận hành hoặc Kế hoạch – Tồn kho. Rất mong được trao đổi thêm cùng anh/chị.</p>
+      </div>
+      <div class="links glass" data-r style="--dl:.08s">
+        <a class="lnk" href="mailto:dinhphuc220403@gmail.com">
+          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m3 7 9 6 9-6"/></svg>
+          <span><small>Email</small><b>dinhphuc220403@gmail.com</b></span>
+        </a>
+        <a class="lnk" href="tel:0364506313">
+          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M5 4h4l2 5-2.5 1.5a11 11 0 0 0 5 5L15 13l5 2v4a2 2 0 0 1-2 2A16 16 0 0 1 3 6a2 2 0 0 1 2-2"/></svg>
+          <span><small>Điện thoại</small><b>0364 506 313</b></span>
+        </a>
+        <a class="lnk" href="https://www.linkedin.com/in/ph%C3%BAc-tr%E1%BA%A7n-186069340">
+          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="7" width="18" height="13" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h2a2 2 0 0 1 2 2v2"/></svg>
+          <span><small>LinkedIn</small><b>Phúc Trần</b></span>
+        </a>
+        <a class="lnk" href="cv.pdf">
+          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M14 3H6a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V9z"/><path d="M14 3v6h6"/><path d="M8 13h8M8 17h5"/></svg>
+          <span><small>CV (PDF)</small><b>Tải bản CV đầy đủ</b></span>
+        </a>
+        <div class="lnk">
+          <svg aria-hidden="true" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M12 21s-7-6.2-7-11.5A7 7 0 0 1 19 9.5C19 14.8 12 21 12 21z"/><circle cx="12" cy="9.5" r="2.5"/></svg>
+          <span><small>Khu vực</small><b>Bình Thạnh, TP. Hồ Chí Minh</b></span>
+        </div>
+      </div>
+      <div class="cta" data-r style="--dl:.16s">
+        <span class="d">Sẵn sàng<br>cho kỳ<br>thực tập.</span>
+        <a href="mailto:dinhphuc220403@gmail.com">Gửi lời mời ↗</a>
+      </div>
+    </div>
+    <footer class="foot">
+      <span>© 2026 Trần Đình Phúc</span>
+      <span>Logistics · Supply Chain · HCMC</span>
+    </footer>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ UI: reveal, rail, section light name ============ -->
+<script>
+(() => {
+  const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold: .12, rootMargin: '0px 0px -6% 0px' });
+  document.querySelectorAll('[data-r]').forEach(el => io.observe(el));
+
+  const secs = [...document.querySelectorAll('section[data-light]')];
+  const rail = [...document.querySelectorAll('.rail a')];
+  const hud = document.getElementById('hudName');
+  let cur = -1;
+  window.__activeSection = () => {
+    const mid = innerHeight * 0.5;
+    let idx = 0;
+    secs.forEach((s, i) => { if (s.getBoundingClientRect().top <= mid) idx = i; });
+    return idx;
+  };
+  const tick = () => {
+    const i = window.__activeSection();
+    if (i !== cur) {
+      cur = i;
+      const id = secs[i].id;
+      rail.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + id));
+      hud.textContent = secs[i].dataset.name;
+      window.dispatchEvent(new CustomEvent('section-light', { detail: secs[i].dataset.light }));
+    }
+  };
+  addEventListener('scroll', tick, { passive: true });
+  addEventListener('resize', tick);
+  tick();
+})();
+
+/* Hero: move the greeting so "Xin chào, tôi là" sits level with the vertical middle of the
+   PORTFOLIO word. Measured (baselines + cap heights), so it holds at every screen size. */
+(() => {
+  const txt = document.querySelector('.hero-txt'), hello = document.querySelector('.hello'),
+        giant = document.querySelector('.giant'), stats = document.querySelector('.stats'),
+        img = document.querySelector('.portrait img');
+  // zero-size markers sitting on each line's baseline
+  const marker = (host) => { const m = document.createElement('span'); m.style.cssText = 'display:inline-block;width:0;height:0'; host.appendChild(m); return m; };
+  const wordBl = marker(giant), helloBl = marker(hello);
+  const ctx = document.createElement('canvas').getContext('2d');
+  const capH = (el) => { const cs = getComputedStyle(el); ctx.font = `${cs.fontStyle} ${cs.fontWeight} ${cs.fontSize} ${cs.fontFamily}`; return ctx.measureText('X').actualBoundingBoxAscent; };
+  // document-space top, ignoring the reveal transform
+  const docTop = (el) => { let y = 0; for (; el; el = el.offsetParent) y += el.offsetTop; return y; };
+  const align = () => {
+    txt.style.top = ''; txt.style.marginBottom = '';
+    if (innerWidth <= 720) return;                          // phone: portrait sits above, nothing to line up
+    for (let i = 0; i < 3; i++) {
+      const cur = parseFloat(txt.style.top) || 0;          // measure from the un-shifted position
+      const wordMid = docTop(wordBl) - capH(giant) / 2, helloMid = docTop(helloBl) - cur - capH(hello) / 2;
+      const shift = Math.round(wordMid - helloMid);
+      txt.style.top = shift + 'px';
+      // keep the buttons clear of the stats row when it sits underneath (2-column layout)
+      const sTop = docTop(stats), tBottom = docTop(txt) + txt.offsetHeight - parseFloat(getComputedStyle(txt).paddingBottom);
+      const statsBelow = stats.getBoundingClientRect().left < txt.getBoundingClientRect().right; // 3-col: stats sit beside, not under
+      if (statsBelow && tBottom > sTop - 24) txt.style.marginBottom = (tBottom - sTop + 24) + 'px';
+      else break;
+    }
+  };
+  align();
+  addEventListener('resize', align);
+  document.fonts && document.fonts.ready.then(align);
+  img.complete ? align() : img.addEventListener('load', align);
+})();
+</script>
+
+<!-- ============ 3D chain ============ -->
+<script type="importmap">
+{ "imports": {
+  "three": "https://cdn.jsdelivr.net/npm/three@0.160.0/build/three.module.js",
+  "three/addons/": "https://cdn.jsdelivr.net/npm/three@0.160.0/examples/jsm/"
+} }
+</script>
+<script type="module">
+import * as THREE from 'three';
+import { RoomEnvironment } from 'three/addons/environments/RoomEnvironment.js';
+
+const canvas = document.getElementById('gl');
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+let renderer;
+try {
+  renderer = new THREE.WebGLRenderer({ canvas, antialias: true, alpha: true, powerPreference: 'high-performance' });
+} catch (e) {
+  canvas.remove();
+  throw e;
+}
+renderer.setPixelRatio(Math.min(devicePixelRatio, 1.75));
+renderer.setClearColor(0x000000, 0);
+renderer.toneMapping = THREE.ACESFilmicToneMapping;
+renderer.toneMappingExposure = 1.05;
+
+const scene = new THREE.Scene();
+
+// 7. Environment map — without it chrome renders black
+const pmrem = new THREE.PMREMGenerator(renderer);
+scene.environment = pmrem.fromScene(new RoomEnvironment(renderer), 0.04).texture;
+pmrem.dispose();
+
+const CAM_Z = 12;
+const camera = new THREE.PerspectiveCamera(50, innerWidth / innerHeight, 0.1, 80);
+camera.position.set(0, 0, CAM_Z);
+scene.add(camera);
+
+// 8. Section lights — live on the camera so they follow it down the page
+const key  = new THREE.DirectionalLight(0xffffff, 2.6); key.position.set(4, 6, 4);
+const rim  = new THREE.PointLight(0xffffff, 140, 0, 2); rim.position.set(-7, 3, -9);
+const fill = new THREE.PointLight(0xffffff, 90, 0, 2);  fill.position.set(7, -4, -8);
+camera.add(key, key.target, rim, fill);
+key.target.position.set(0, 0, -CAM_Z);
+
+// 1. One link: torus r 0.5 / tube 0.12, stretched y × 1.6
+const COUNT = 80;
+const geo = new THREE.TorusGeometry(0.5, 0.12, 22, 64);
+geo.scale(1, 1.6, 1);
+const PITCH = 2 * (0.5 - 0.12) * 1.6; // inner length: centre-to-centre of two taut, interlocked links
+
+// 7. Chrome: metalness 1, roughness 0.2 (+ env map above).
+//    uEnvTint lets the section light colour the reflections too.
+const envTint = { value: new THREE.Color(1, 1, 1) };
+const mat = new THREE.MeshStandardMaterial({ color: 0xffffff, metalness: 1, roughness: 0.2 });
+mat.onBeforeCompile = (sh) => {
+  sh.uniforms.uEnvTint = envTint;
+  sh.fragmentShader = 'uniform vec3 uEnvTint;\n' + sh.fragmentShader.replace(
+    '#include <lights_fragment_maps>',
+    '#include <lights_fragment_maps>\n#if defined( RE_IndirectSpecular )\n radiance *= uEnvTint;\n#endif\n#if defined( RE_IndirectDiffuse )\n iblIrradiance *= uEnvTint;\n#endif'
+  );
+};
+
+// 2. 80 links, one InstancedMesh, one draw call
+const chain = new THREE.InstancedMesh(geo, mat, COUNT);
+chain.instanceMatrix.setUsage(THREE.DynamicDrawUsage);
+chain.frustumCulled = false;
+scene.add(chain);
+
+// 3. Closed CatmullRom path. The front run zig-zags down past every section;
+//    the return run goes behind the camera so the loop is never seen closing.
+let curve, linkScale = 1, COLUMN = 12;
+function buildCurve() {
+  const aspect = innerWidth / innerHeight;
+  camera.aspect = aspect;
+  camera.fov = aspect < 0.8 ? 62 : 50;
+  camera.updateProjectionMatrix();
+  const visH = 2 * CAM_Z * Math.tan(THREE.MathUtils.degToRad(camera.fov / 2));
+  const visW = visH * aspect;
+  const W = Math.min(visW * 0.36, 6.4);
+  const C = COLUMN;
+  const V = (x, y, z) => new THREE.Vector3(x, y, z);
+  const pts = [V(0.55 * W, 9.8, -1)];
+  const N = 18;
+  for (let i = 0; i <= N; i++) {
+    const u = i / N;
+    pts.push(V(
+      W * 0.82 * Math.sin(u * Math.PI * 2 * 1.75 + 0.9),
+      3.4 - u * (C + 6.8),
+      2.6 * Math.sin(u * Math.PI * 2 * 2.6 + 0.3)
+    ));
+  }
+  pts.push(V(0, -(C + 9.8), 1.5), V(0, -(C + 10.8), 8), V(0, -(C + 7), 15), V(0, -C / 2, 15.5), V(0, 6.5, 15), V(0.3 * W, 10.8, 7));
+  curve = new THREE.CatmullRomCurve3(pts, true, 'centripetal');
+  curve.arcLengthDivisions = 1200;
+  curve.updateArcLengths();
+  linkScale = (curve.getLength() / COUNT) / PITCH; // keeps the links locked at any screen size
+}
+
+// 4 + 5. Place every link on the path, every second one turned 90° around the tangent
+const P = new THREE.Vector3(), T = new THREE.Vector3(), X = new THREE.Vector3(), Z = new THREE.Vector3();
+const REF = new THREE.Vector3(0, 0, 1), M = new THREE.Matrix4(), S = new THREE.Vector3();
+function placeLinks(offset) {
+  S.setScalar(linkScale);
+  for (let i = 0; i < COUNT; i++) {
+    const t = (((i / COUNT + offset) % 1) + 1) % 1;
+    curve.getPointAt(t, P);
+    curve.getTangentAt(t, T).normalize();
+    X.crossVectors(T, REF);
+    if (X.lengthSq() < 1e-4) X.set(1, 0, 0); else X.normalize();
+    Z.crossVectors(X, T).normalize();
+    if (i & 1) M.makeBasis(Z, T, X.negate()); // 90° around the tangent
+    else       M.makeBasis(X, T, Z);
+    M.scale(S).setPosition(P);
+    chain.setMatrixAt(i, M);
+  }
+  chain.instanceMatrix.needsUpdate = true;
+}
+
+// 8. Light per section: white → red → cyan rgb(80,220,255)
+const LIGHTS = {
+  white: { c: new THREE.Color('#ffffff'),        css: [255, 255, 255] },
+  red:   { c: new THREE.Color('#ff2a2e'),        css: [255, 58, 62] },
+  cyan:  { c: new THREE.Color('rgb(80,220,255)'), css: [80, 220, 255] },
+};
+const lightNow = new THREE.Color(1, 1, 1);
+const cssNow = [255, 255, 255];
+let lightTarget = LIGHTS.white;
+addEventListener('section-light', (e) => { lightTarget = LIGHTS[e.detail] || LIGHTS.white; });
+{ const secs = document.querySelectorAll('section[data-light]'); const i = window.__activeSection ? window.__activeSection() : 0; lightTarget = LIGHTS[secs[i]?.dataset.light] || LIGHTS.white; }
+const root = document.documentElement.style;
+let lastCss = '';
+
+// 6. Scroll moves the offset (smoothed, so it feels pulled)
+let sp = 0, mx = 0, my = 0, tmx = 0, tmy = 0;
+const scrollP = () => scrollY / Math.max(1, document.documentElement.scrollHeight - innerHeight);
+sp = scrollP();
+addEventListener('pointermove', (e) => { tmx = e.clientX / innerWidth * 2 - 1; tmy = e.clientY / innerHeight * 2 - 1; }, { passive: true });
+
+function resize() {
+  renderer.setSize(innerWidth, innerHeight, false);
+  buildCurve();
+}
+addEventListener('resize', resize);
+resize();
+
+let last = performance.now();
+function frame(now) {
+  const dt = Math.min(0.05, (now - last) / 1000); last = now;
+  const k = (rate) => reduce ? 1 : 1 - Math.exp(-dt * rate);
+
+  sp += (scrollP() - sp) * k(5);
+  mx += (tmx - mx) * k(3); my += (tmy - my) * k(3);
+
+  camera.position.set(mx * 0.45, -sp * COLUMN - my * 0.3, CAM_Z);
+  camera.lookAt(mx * 0.12, -sp * COLUMN, 0);
+
+  placeLinks(-sp * 0.6);   // scroll down → chain is hauled up through the page
+
+  // light colour
+  lightNow.lerp(lightTarget.c, k(3.2));
+  key.color.copy(lightNow); rim.color.copy(lightNow); fill.color.copy(lightNow);
+  envTint.value.copy(lightNow).multiplyScalar(0.93).addScalar(0.07);
+  for (let j = 0; j < 3; j++) cssNow[j] += (lightTarget.css[j] - cssNow[j]) * k(3.2);
+  const css = cssNow.map(Math.round).join(',');
+  if (css !== lastCss) { root.setProperty('--light', css); lastCss = css; }
+
+  renderer.render(scene, camera);
+  requestAnimationFrame(frame);
+}
+requestAnimationFrame(frame);
+</script>
+</body>
+</html>
